@@ -47,9 +47,6 @@
     <ul class="navbar-nav ml-auto">
       {% unless game_id == 'portal' %}
         <li class="nav-item">
-          <a class="nav-link" href="{{ '/' | relative_url }}">All games</a>
-        </li>
-        <li class="nav-item">
           <a class="nav-link{% if page.name == 'memories.md' %} active{% endif %}" href="{{ game.memories | relative_url }}"{% if page.name == 'memories.md' %} aria-current="page"{% endif %}>Memories</a>
         </li>
       {% endunless %}
@@ -97,8 +94,8 @@
   {% if site.avatar and page.show-avatar != false %}
     <div class="avatar-container">
       <div class="avatar-img-border">
-        <a href="{% if game_id == 'portal' %}{{ '/' | relative_url }}{% else %}{{ game.home | relative_url }}{% endif %}">
-          <img alt="Navigation bar avatar" class="avatar-img" src="{{ site.avatar | relative_url }}" />
+          <a href="{{ '/' | relative_url }}" aria-label="All games">
+          <img alt="" class="avatar-img" src="{{ site.avatar | relative_url }}" />
         </a>
       </div>
     </div>
