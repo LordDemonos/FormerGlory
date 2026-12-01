@@ -1,6 +1,6 @@
 (function () {
   var games = {
-    quarm: { name: "Project Quarm", home: "/aboutme" },
+    quarm: { name: "Project Quarm", home: "/news" },
     wow: { name: "WoW Forever", home: "/wow/" },
     mm: { name: "Monsters & Memories", home: "/mm/" },
     adrullan: { name: "Adrullan", home: "/adrullan/" }
