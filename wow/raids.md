@@ -18,6 +18,10 @@ Monday and Tuesday are squad nights. Wednesday is pair night. Friday is guild ni
 
 Squads are not assigned to Monday or Tuesday yet. See [Teams]({{ '/wow/teams' | relative_url }}).
 
+## Voice
+
+Monday and Tuesday each need two channels. Wednesday needs two, one for each pair. Those channels are WoW Raid 1, WoW Raid 2, WoW Raid 3, and WoW Raid 4. Friday uses one of them. WoW: Forever Guild Channel stays the lobby.
+
 ## Until the roster is full
 
 A night stays on the calendar and runs only when it has the exact number of players.
