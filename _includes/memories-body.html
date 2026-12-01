@@ -1,0 +1,18 @@
+<p>This page holds screenshots from every game Former Glory plays. Send one to an officer, or send it through <a href="https://github.com/lorddemonos/formerglory">GitHub</a>. Include the game, who is in the shot, and a one-line caption. An officer adds the file and the caption. There is no upload button on this page.</p>
+
+{% assign shots = site.data.gallery.shots %}
+{% if shots and shots.size > 0 %}
+<div class="memory-grid">
+  {% assign ordered = shots | sort: 'date' | reverse %}
+  {% for shot in ordered %}
+  <figure class="memory-shot">
+    <img src="{{ shot.image | relative_url }}" alt="{{ shot.caption | escape }}">
+    <figcaption>
+      <span class="memory-game">{{ shot.game }}</span>
+      {{ shot.caption }}
+      {% if shot.credit %}<span class="memory-credit">{{ shot.credit }}</span>{% endif %}
+    </figcaption>
+  </figure>
+  {% endfor %}
+</div>
+{% endif %}

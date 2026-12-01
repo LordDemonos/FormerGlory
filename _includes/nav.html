@@ -1,18 +1,30 @@
+{% assign game_id = page.game | default: 'quarm' %}
+{% assign game = site.data.games[game_id] %}
+{% unless game %}
+  {% assign game_id = 'quarm' %}
+  {% assign game = site.data.games.quarm %}
+{% endunless %}
+{% assign game_nav = site.data.nav[game_id] %}
+
 <nav class="navbar navbar-expand-xl navbar-light fixed-top navbar-custom {% if page.nav-short %}top-nav-short-permanent{% else %}top-nav-regular{% endif %}">
 
   {%- if site.title-img -%}
     <a class="navbar-brand navbar-brand-logo" href="{{ '/' | absolute_url }}"><img alt="{{ site.title }} Logo" src="{{ site.title-img | relative_url}}"/></a>
   {%- elsif site.title -%}
     <div class="navbar-nav">
-      <a class="nav-link" href="{{ '' | absolute_url }}">
-        {% if site.title-img %}
-          <img src="{{ site.title-img | relative_url }}" alt="{{ site.title }}" />
-        {% endif %}
-        <span>{{ site.title }}</span>
-      </a>
+      {% if game_id == 'portal' %}
+        <a class="nav-link nav-game-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      {% else %}
+        <a class="nav-link nav-game-name" href="{{ game.home | relative_url }}">
+          <span class="nav-game-full">{{ game.name }}</span>
+          <span class="nav-game-short">{{ game.short | default: game.name }}</span>
+        </a>
+      {% endif %}
       {% if site.discord_url %}
         <a class="nav-link" href="{{ site.discord_url }}">Discord</a>
-        <a class="nav-link" href="https://formerglory.opendkp.com/">OpenDKP</a>
+        {% if game_id == 'quarm' %}
+          <a class="nav-link" href="https://formerglory.opendkp.com/">OpenDKP</a>
+        {% endif %}
       {% endif %}
       {% if site.wiki_url %}
         <a class="nav-link" href="{{ site.wiki_url }}">Wiki</a>
@@ -33,21 +45,27 @@
 
   <div class="collapse navbar-collapse" id="main-navbar">
     <ul class="navbar-nav ml-auto">
-      {%- for link in site.navbar-links -%}
-        {%- if link[1].first %}
+      {% unless game_id == 'portal' %}
+        <li class="nav-item">
+          <a class="nav-link" href="{{ '/' | relative_url }}">All games</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link{% if page.name == 'memories.md' %} active{% endif %}" href="{{ game.memories | relative_url }}"{% if page.name == 'memories.md' %} aria-current="page"{% endif %}>Memories</a>
+        </li>
+      {% endunless %}
+      {%- for item in game_nav -%}
+        {%- if item.links -%}
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{ link[0] }}</a>
-            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown">
-              {%- for childlink in link[1] -%}
-                {%- for linkparts in childlink %}
-                  <a class="dropdown-item" href="{{ linkparts[1] | relative_url }}">{{ linkparts[0] }}</a>
-                {%- endfor -%}
-              {%- endfor %}
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown-{{ forloop.index }}" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{ item.name }}</a>
+            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown-{{ forloop.index }}">
+              {%- for child in item.links -%}
+                <a class="dropdown-item" href="{{ child.url | relative_url }}">{{ child.name }}</a>
+              {%- endfor -%}
             </div>
           </li>
-        {% else %}
+        {%- else -%}
           <li class="nav-item">
-            <a class="nav-link" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
+            <a class="nav-link" href="{{ item.url | relative_url }}">{{ item.name }}</a>
           </li>
         {%- endif -%}
       {%- endfor -%}
@@ -79,7 +97,7 @@
   {% if site.avatar and page.show-avatar != false %}
     <div class="avatar-container">
       <div class="avatar-img-border">
-        <a href="{{ '/' | absolute_url }}">
+        <a href="{% if game_id == 'portal' %}{{ '/' | relative_url }}{% else %}{{ game.home | relative_url }}{% endif %}">
           <img alt="Navigation bar avatar" class="avatar-img" src="{{ site.avatar | relative_url }}" />
         </a>
       </div>

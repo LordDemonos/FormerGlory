@@ -1,0 +1,43 @@
+quarm:
+  - name: Guild
+    links:
+      - name: About FG
+        url: aboutme
+      - name: DKP
+        url: aboutdkp
+      - name: Requirements
+        url: requirements
+      - name: Raid Schedule
+        url: raids
+      - name: News
+        url: news
+  - name: Strategy
+    links:
+      - name: Boss Guides
+        url: strategy
+      - name: Raid Loot
+        url: raid-loot
+      - name: Spell Focus Items
+        url: focus
+      - name: Alternate Advancement
+        url: aa
+      - name: GINA Guide
+        url: gina
+      - name: EQLogParser Guide
+        url: eqlp
+      - name: PQ Companion Guide
+        url: pq-companion
+  - name: Services
+    links:
+      - name: Target Requests
+        url: targets
+      - name: Spell Bank
+        url: spells
+      - name: Sky Bank
+        url: sky
+
+wow:
+  - name: Raid Week
+    url: wow/raids
+  - name: Teams
+    url: wow/teams

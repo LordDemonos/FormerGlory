@@ -956,6 +956,29 @@ h2 {
   .navbar-nav .nav-link {
     padding: 0.5rem 0.5rem;
   }
+
+  #main-navbar > .navbar-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    overflow-x: visible;
+    width: 100%;
+    gap: 0;
+  }
+
+  #main-navbar > .navbar-nav > .nav-item {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  #main-navbar .dropdown-menu {
+    position: static;
+    float: none;
+    width: 100%;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
 }
 
 /* View Toggle Button */
@@ -2608,5 +2631,119 @@ body:not(.strategy-page):not(.spoilers-page) .view-toggle {
 
   .pop-map-note {
     grid-column: 1;
+  }
+}
+
+/* Game portal and per-game bar */
+body.game-quarm { --game-accent: #8a7340; }
+body.game-wow { --game-accent: #9a3030; }
+body.game-mm { --game-accent: #2f6b45; }
+body.game-adrullan { --game-accent: #53407a; }
+
+.nav-game-name {
+  box-shadow: inset 0 -2px 0 var(--game-accent, transparent);
+  font-weight: 700;
+}
+
+.nav-game-short {
+  display: none;
+}
+
+body.game-portal .nav-game-name {
+  box-shadow: none;
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  .nav-game-full {
+    display: none;
+  }
+
+  .nav-game-short {
+    display: inline;
+  }
+}
+
+.continue-game {
+  margin: 0 0 1.25rem;
+}
+
+.game-picker {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.game-card {
+  --game-accent: var(--link-col);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-height: 7.5rem;
+  padding: 1.25rem 1.35rem;
+  border: 1px solid var(--navbar-border-col);
+  border-left: 4px solid var(--game-accent);
+  background: var(--navbar-col);
+  color: var(--text-col);
+  text-decoration: none;
+}
+
+.game-card:hover,
+.game-card:focus {
+  color: var(--text-col);
+  text-decoration: none;
+  border-color: var(--game-accent);
+}
+
+.game-card:focus {
+  outline: 2px solid var(--game-accent);
+  outline-offset: 3px;
+}
+
+.game-card h2 {
+  margin: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+  font-size: 1.35rem;
+  color: var(--text-col);
+}
+
+.game-card p {
+  margin: 0;
+}
+
+.game-card-quarm { --game-accent: #8a7340; }
+.game-card-wow { --game-accent: #9a3030; }
+.game-card-mm { --game-accent: #2f6b45; }
+.game-card-adrullan { --game-accent: #53407a; }
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.memory-shot {
+  margin: 0;
+}
+
+.memory-shot figcaption {
+  margin-top: 0.5rem;
+}
+
+.memory-game,
+.memory-credit {
+  display: block;
+  font-size: 0.85rem;
+}
+
+.memory-game {
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .game-picker {
+    grid-template-columns: 1fr 1fr;
   }
 }

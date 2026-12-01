@@ -29,26 +29,8 @@ author: Xanax
 
 ###############################################
 # --- List of links in the navigation bar --- #
+# Game menus live in _data/nav.yml.
 ###############################################
-
-navbar-links:
-  Guild:
-    - About FG: "aboutme"
-    - DKP: "aboutdkp"
-    - Requirements: "requirements"
-    - Raid Schedule: "raids"
-  Strategy:
-    - Boss Guides: "strategy"
-    - Raid Loot: "raid-loot"
-    - Spell Focus Items: "focus"
-    - Alternate Advancement: "aa"
-    - GINA Guide: "gina"
-    - EQLogParser Guide: "eqlp"
-    - PQ Companion Guide: "pq-companion"
-  Services:
-    - Target Requests: "targets"
-    - Spell Bank: "spells"
-    - Sky Bank: "sky"
 
 ################
 # --- Logo --- #
@@ -210,6 +192,7 @@ site-js:
  - "/assets/js/image-resize.js"
  - "/assets/js/view-toggle.js"
  - "/assets/js/copy-text.js"
+ - "/assets/js/game-context.js"
 
 #################################
 # --- Web Analytics Section --- #
@@ -310,7 +293,6 @@ timezone: "America/Toronto"
 markdown: kramdown
 highlighter: rouge
 permalink: /:title/
-paginate: 5
 
 kramdown:
   input: GFM
@@ -330,6 +312,22 @@ defaults:
       path: "" # any file that's not a post will be a "page" layout by default
     values:
       layout: "page"
+      game: quarm
+  -
+    scope:
+      path: "wow"
+    values:
+      game: wow
+  -
+    scope:
+      path: "mm"
+    values:
+      game: mm
+  -
+    scope:
+      path: "adrullan"
+    values:
+      game: adrullan
   -
     scope:
       path: ""

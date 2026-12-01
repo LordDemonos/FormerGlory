@@ -1,0 +1,33 @@
+portal:
+  name: Former Glory
+  home: /
+  memories: /
+  accent: "#404040"
+
+quarm:
+  name: Project Quarm
+  short: Quarm
+  home: /aboutme
+  memories: /memories
+  accent: "#8a7340"
+
+wow:
+  name: WoW Forever
+  short: WoW
+  home: /wow/
+  memories: /wow/memories
+  accent: "#9a3030"
+
+mm:
+  name: Monsters & Memories
+  short: M&M
+  home: /mm/
+  memories: /mm/memories
+  accent: "#2f6b45"
+
+adrullan:
+  name: Adrullan
+  short: Adrullan
+  home: /adrullan/
+  memories: /adrullan/memories
+  accent: "#53407a"
