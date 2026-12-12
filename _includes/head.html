@@ -91,6 +91,15 @@
   {% include cloudflare_analytics.html %}
   {% include mathjax.html %}
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  {% if page.cover-img %}
+    {% unless page.cover-img.first %}
+  <link rel="preload" as="image" href="{{ page.cover-img | relative_url }}" fetchpriority="high">
+    {% endunless %}
+  {% endif %}
+
   {% if layout.common-ext-css %}
     {% for css in layout.common-ext-css %}
       {% include ext-css.html css=css %}

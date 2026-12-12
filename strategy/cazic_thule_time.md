@@ -72,15 +72,21 @@ cover-img: /assets/img/Cazic-Thule-Time.png
 <div class="ability-cell">Immune to lull effects</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Cazic Thule&gt; - CH Chain: 2sec, Hits 1458, Rampage, Dual Wield, Unslowable, Casts: Aura of Fear (PBAE, 2000 DD + 550/tick + 6s stun, Poison -150, 3 min recast), Call of the Faceless (PBAE, 200/tick + 40% snare + silence, Poison -150, 3 min recast), Timeless Panic (PBAE, 1000 DD + fear, Magic -350, 42s recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Cazic Thule&gt; - CH Chain: 2sec, Hits 1458, Rampage, Dual Wield, Unslowable, No leash, Clerics at 115, Fear knight, Casts: Aura of Fear (PBAE 500, 2000 DD + 550/tick + 6s stun, Poison -150, 3 min recast), Call of the Faceless (PBAE 500, 200/tick + 40% snare + silence, Poison -150, 3 min recast), Timeless Panic (PBAE 125, 1000 DD + fear, Magic -350, 42s recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 5. [Plane of Time](/strategy/plane_of_time).
+<a href="/assets/img/Time-Map-Cazic.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Cazic.svg" alt="Cazic Thule positions"/>
+</a>
 
-He is **Unslowable**. Rampage. Dual Wield. Hits 1458. Attack delay 11. 1.7M HP.
+Phase 5 in [Plane of Time](/strategy/plane_of_time). He does not leash. Clear his room. He stays inactive until that trash is dead.
+
+He is **Unslowable**. He rampages and dual wields, hits for 1458 on an 11 delay, and has 1.7M HP.
+
+**Aura of Fear** and **Call of the Faceless** reach 500, so they hit the clerics at 115, and the wall does not stop them. **Timeless Panic** reaches 125, so stand straight back from the tank. Put a knight with fear immunity on the tank.
 
 **Aura of Fear** is a PBAE (2000 DD + 550/tick + 6s stun, Poison -150, 3 min recast).
 
 **Call of the Faceless** is a PBAE (200/tick + 40% snare + silence, Poison -150, 3 min recast).
 
-**Timeless Panic** is a PBAE (1000 DD + fear, Magic -350, 42s recast). Knight with fear immunity on tank.
+**Timeless Panic** is a PBAE (1000 DD + fear, Magic -350, 42s recast).
 

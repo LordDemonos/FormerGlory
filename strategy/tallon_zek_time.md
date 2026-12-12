@@ -76,17 +76,25 @@ cover-img: /assets/img/Tallon-Zek-Time.png
 <div class="ability-cell">Immune to lull effects</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Tallon Zek&gt; - CH Chain: 1sec, Hits 3040, Rampage, Dual Wield, Unslowable, Kill before Vallon, Casts: Barb of Tallon (Targeted AE, cold 40% slow/snare DD / fire DD / disease 300/tick + AC -147 + 60% agro / poison DD), Tallon's Balance (PBAE, -300 all resists, Unresistable, 60s recast), Planeshift (PBAE, 50% mana cost, Magic -200, 7 min recast), Strategic Blow (Single, 2000 DD + 500/tick + 8s stun, Cold -200, 7 min recast), 1.4M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Tallon Zek&gt; - CH Chain: 1sec, Hits 3040, Rampage, Dual Wield, Unslowable, Kill before Vallon, South corner, South wall, Clerics at 115, Barbs 50 on the tank, Casts: Barb of Tallon (Targeted AE, cold 40% slow/snare DD / fire DD / disease 300/tick + AC -147 + 60% agro / poison DD), Tallon's Balance (PBAE 375, -300 all resists, Unresistable, 60s recast), Planeshift (PBAE 375, 50% mana cost, Magic -200, 7 min recast), Strategic Blow (Single, 2000 DD + 500/tick + 8s stun, Cold -200, 7 min recast), 1.4M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 4. [Plane of Time](/strategy/plane_of_time). Kill **Tallon Zek** before **[Vallon Zek](/strategy/vallon_zek_time)** so you have room. Do not aggro Vallon.
+<a href="/assets/img/Time-Map-Tallon.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Tallon.svg" alt="Tallon Zek positions"/>
+</a>
 
-He is **Unslowable**. Rampage. Dual Wield. Hits 3040. Attack delay 11. Assist 100. 1.4M HP.
+Phase 4 in [Plane of Time](/strategy/plane_of_time). Kill **Tallon Zek** before **[Vallon Zek](/strategy/vallon_zek_time)**. Hug the south wall into the Zek room so Vallon does not aggro.
 
-**Barb of Tallon** has four versions (Targeted AE, Cold -100 40% slow + 40% snare DD / Fire -100 DD / Disease -100 300/tick + AC -147 + 60% agro / Poison -100 single DD).
+Pull him once before the raid moves in, so **Planeshift** lands outside heal range. Clerics then stand at 115, behind the tank. **Tallon's Balance** and **Planeshift** reach 375, so they hit the clerics, and the wall does not stop them. Send the rampage tank in first, then the main tank, and keep defensive on the main tank. Kill him in the south corner, on his spawn. Melee stays behind him.
 
-**Tallon's Balance** is a PBAE (-300 all resists, Unresistable, 60s recast).
+If his X drops below 250, he ports home, wipes hate, and dispels himself. Do not pull him out of the room.
 
-**Planeshift** is a PBAE (50% mana cost, Magic -200, 7 min recast). Pull it before the raid engages if you want it gone.
+He is **Unslowable**. He rampages and dual wields, hits for 3040 on an 11 delay, assists at 100, and has 1.4M HP.
+
+**Barb of Tallon** has four versions (Targeted AE, Cold -100 40% slow + 40% snare DD / Fire -100 DD / Disease -100 300/tick + AC -147 + 60% agro / Poison -100 single DD). He uses one about every 3.5 seconds. The widest reaches 50 around the tank, and clerics at 115 are outside it.
+
+**Tallon's Balance** is a PBAE (-300 all resists, Unresistable, 60s recast). It reaches 375.
+
+**Planeshift** is a PBAE (50% mana cost, Magic -200, 7 min recast). It reaches 375. The opening pull is the one that lands before the clerics move in.
 
 **Strategic Blow** is a single (2000 DD + 500/tick + 8s stun, Cold -200, 7 min recast).
 

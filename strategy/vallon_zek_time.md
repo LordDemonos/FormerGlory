@@ -71,15 +71,21 @@ cover-img: /assets/img/Vallon-Zek-Time.png
 <div class="ability-cell">Immune to lull effects</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Vallon Zek&gt; - CH Chain: 1sec, Hits 3000, Rampage, Dual Wield, Unslowable, Multi tank, Clones at 50%, Casts: Vallon's Precision (PBAE, 100/tick + AC -59 + 40% agro, Unresistable, 35s recast), Tactical Strike (Single, FD + 30s stun, Unresistable, 24s recast), 1.4M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Vallon Zek&gt; - CH Chain: 1sec, Hits 3000, Rampage, Dual Wield, Unslowable, Multi tank, Clones at 50%, Kill Vallon then fakes, Stay in the room, Precision 94, Casts: Vallon's Precision (PBAE 94, 100/tick + AC -59 + 40% agro, Unresistable, 35s recast), Tactical Strike (Single, FD + 30s stun, Unresistable, 24s recast), 1.4M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 4. [Plane of Time](/strategy/plane_of_time). Kill **[Tallon Zek](/strategy/tallon_zek_time)** first so you have room.
+<a href="/assets/img/Time-Map-Vallon.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Vallon.svg" alt="Vallon Zek positions"/>
+</a>
 
-He is **Unslowable**. Rampage. Dual Wield. Hits 3000. Attack delay 11. Assist 100. 1.4M HP.
+Phase 4 in [Plane of Time](/strategy/plane_of_time). Kill **[Tallon Zek](/strategy/tallon_zek_time)** first. Vallon is in the same room and uses the same leash.
 
-**Tactical Strike** is a single (FD + 30s stun, Unresistable, 24s recast). Multiple tanks. Spam heal. CH chain will not hold through the FD.
+He is **Unslowable**. He rampages and dual wields, hits for 3000 on an 11 delay, assists at 100, and has 1.4M HP.
 
-**Vallon's Precision** is a PBAE (100/tick + AC -59 + 40% agro, Unresistable, 35s recast). DPS watch aggro.
+If his X drops below 250, he ports home, wipes hate, and dispels himself. Kill him inside the room.
 
-**45–50%:** two Vallon clones. Root or kite them. Kill clones, then finish Vallon.
+**Tactical Strike** is a single (FD + 30s stun, Unresistable, 24s recast). The next tank picks him up. Use more than one tank and spam heals. The CH chain will not hold through the FD.
+
+**Vallon's Precision** is a PBAE (100/tick + AC -59 + 40% agro, Unresistable, 35s recast). It reaches 94. Clerics at 115, behind the tank, are outside it, and the wall does not stop it. DPS watch aggro.
+
+At **50%**, two Vallon fakes spawn and run to him. Root or kite them inside the room. Do not pull them west of the door. They port home on the same line. Kill Vallon, then the fakes.
 

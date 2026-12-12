@@ -104,7 +104,20 @@ let BeautifulJekyllJS = {
   },
 
   setImg : function(src, desc) {
-    $(".intro-header.big-img").css("background-image", 'url(' + src + ')');
+    const headerImg = document.querySelector(".intro-header-img");
+    if (headerImg) {
+      let next = src;
+      try {
+        next = new URL(src, window.location.href).href;
+      } catch (e) {
+        next = src;
+      }
+      if (headerImg.src !== next) {
+        headerImg.src = src;
+      }
+    } else if (src) {
+      $(".intro-header.big-img").css("background-image", "url('" + src + "')");
+    }
     if (typeof desc !== typeof undefined && desc !== false) {
       $(".img-desc").text(desc).show();
     } else {
@@ -113,12 +126,36 @@ let BeautifulJekyllJS = {
   },
 
   initSearch : function() {
-    if (!document.getElementById("beautifuljekyll-search-overlay")) {
+    const overlay = document.getElementById("beautifuljekyll-search-overlay");
+    if (!overlay) {
       return;
     }
 
+    let searchLoading = false;
+    const loadSearch = function() {
+      if (searchLoading) {
+        return;
+      }
+      searchLoading = true;
+      const script = document.createElement("script");
+      script.src = "https://unpkg.com/simple-jekyll-search@1.10.0/dest/simple-jekyll-search.min.js";
+      script.onload = function() {
+        window.SimpleJekyllSearch({
+          searchInput: document.getElementById("nav-search-input"),
+          resultsContainer: document.getElementById("search-results-container"),
+          json: overlay.getAttribute("data-search-json")
+        });
+        const input = document.getElementById("nav-search-input");
+        if (input && input.value) {
+          input.dispatchEvent(new Event("input"));
+        }
+      };
+      document.body.appendChild(script);
+    };
+
     $("#nav-search-link").click(function(e) {
       e.preventDefault();
+      loadSearch();
       $("#beautifuljekyll-search-overlay").show();
       $("#nav-search-input").focus().select();
       $("body").addClass("overflow-hidden");

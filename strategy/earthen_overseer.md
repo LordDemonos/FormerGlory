@@ -62,9 +62,13 @@ cover-img: /assets/img/strategy.webp
 <div class="ability-cell">NO LOITERING</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Earthen Overseer&gt; - CH Chain: 4sec, 6sec slowed, Hits 1462, Dual Wield, Slowable (75% mit), Mezzable, 200k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Earthen Overseer&gt; - CH Chain: 4sec, 6sec slowed, Hits 1462, Dual Wield, Slowable (75% mit), Mezzable, Three stops, Kill the pairs, 200k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 2. [Plane of Time](/strategy/plane_of_time). Three branches. Clear trash. A second wave and the named spawn. Air and Earth share a branch.
+<a href="/assets/img/Time-Map-Overseer.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Overseer.svg" alt="Earthen Overseer positions"/>
+</a>
 
-He is **Slowable** (75% mit). Dual Wield. Hits 1462. Attack delay 14. Assist 50. 200k HP. Mezzable.
+Phase 2 in [Plane of Time](/strategy/plane_of_time). Air and Earth share a branch. He walks three stops, and each stop wakes a pair. He does not aggro until the last stop. Kill each pair. Slow them, and try mez and root. Fight him at that last stop.
+
+He is **Slowable** (75% mitigation) and mezzable. He dual wields, hits for 1462 on a 14 delay, assists at 50, and has 200k HP.
 

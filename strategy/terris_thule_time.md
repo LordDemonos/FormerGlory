@@ -72,17 +72,33 @@ cover-img: /assets/img/Terris-Thule-Time.png
 <div class="ability-cell">Immune to lull effects</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Terris Thule&gt; - CH Chain: 2sec, Hits 1801, Rampage, Dual Wield, Unslowable, Adds at 90/50/10, Casts: Quivering Nightmares (PBAE, 25% spell/bash hate + -200 stats, Magic -400, 24s recast), Phantasmal Torment (PBAE, 200/tick + 150 mana/tick, Magic -300, 30s recast), Insipid Dreams (PBAE, 1200 DD + 4s stun, Fire -450, 60s recast), 1.1M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Terris Thule&gt; - CH Chain: 2sec, Hits 1801, Rampage, Dual Wield, Unslowable, Adds at 90/50/10, North offtank, South mez, Kill on spawn, Dispel mana drain, Clerics at 115, Casts: Quivering Nightmares (PBAE 500, 25% spell/bash hate + -200 stats, Magic -400, 24s recast), Phantasmal Torment (PBAE 500, 200/tick + 150 mana/tick, Magic -300, 30s recast), Insipid Dreams (PBAE 250, 1200 DD + 4s stun, Fire -450, 60s recast), 1.1M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 4. [Plane of Time](/strategy/plane_of_time).
+<a href="/assets/img/Time-Map-Terris.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Terris.svg" alt="Terris Thule positions"/>
+</a>
 
-She is **Unslowable**. Rampage. Dual Wield. Hits 1801. Attack delay 11. 1.1M HP.
+Phase 4 in [Plane of Time](/strategy/plane_of_time). Kill her on her spawn.
 
-Four adds at about **90%**, **50%**, and **10%**. Looking into the room, right side mezzable. Left side tank or CC. Some adds mez.
+She is **Unslowable**. She rampages and dual wields, hits for 1801 on an 11 delay, and has 1.1M HP.
 
-**Quivering Nightmares** is a PBAE (25% spell/bash hate + STR/AGI/STA/INT/WIS -200, Magic -400, 24s recast).
+Stay full size. The room has water.
 
-**Phantasmal Torment** is a PBAE (200/tick + 150 mana/tick, Magic -300, 30s recast).
+**Quivering Nightmares** and **Phantasmal Torment** reach 500. **Insipid Dreams** reaches 250. All three reach the clerics healing at 115, and the wall does not stop them. The bard sings magic resist with the clerics. Casters keep two junk buffs in the top slots and click them off before the pull. Dispel **Phantasmal Torment** when it lands.
+
+If she moves more than 130 east or south of her spawn, she ports home, wipes hate, and dispels herself.
+
+Four adds spawn at **90%**, **50%**, and **10%**. Offtank the north pair. The south pair is mezzable. Kill the north pair as they spawn, and mez the south pair. Adds that get more than 200 from her spawn port home and run back to her.
+
+At **90%**, two **Summoned Guardian of Terris** spawn on the north and two **Phantasm of Terris** spawn on the south.
+
+At **50%**, two **Summoned Knight of Terris** spawn on the north and two **Nightmare Knight of Terris** spawn on the south.
+
+At **10%**, one of each spawns.
+
+**Quivering Nightmares** is a PBAE (25% spell/bash hate + STR/AGI/STA/INT/WIS -200, Magic -400, 24s recast). Watch spell aggro.
+
+**Phantasmal Torment** is a PBAE (200/tick + 150 mana/tick, Magic -300, 30s recast). Dispel it.
 
 **Insipid Dreams** is a PBAE (1200 DD + 4s stun, Fire -450, 60s recast).
 

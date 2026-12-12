@@ -71,15 +71,21 @@ cover-img: /assets/img/Bertoxxulous-Time.png
 <div class="ability-cell">Immune to lull effects</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Bertoxxulous&gt; - CH Chain: 2sec, Hits 1600, Rampage, Dual Wield, Unslowable, No leash, Casts: Black Plague (PBAE, 700/tick + 80% snare, Disease -300, 18 disease, 20s recast), Rain of Bile (Targeted AE, 975 DD + 275 mana, Poison -300, 60s recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Bertoxxulous&gt; - CH Chain: 2sec, Hits 1600, climbs to 2200, Rampage, Dual Wield, Unslowable, No leash, Clerics at 115, Casts: Black Plague (PBAE 500, 700/tick + 80% snare, Disease -300, 18 disease, 20s recast), Rain of Bile (Targeted AE 300, 975 DD + 275 mana, Poison -300, 60s recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 5. [Plane of Time](/strategy/plane_of_time). He does not leash. Kill him on the floor.
+<a href="/assets/img/Time-Map-Bertoxxulous.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Bertoxxulous.svg" alt="Bertoxxulous positions"/>
+</a>
 
-He is **Unslowable**. Rampage. Dual Wield. Hits 1600. Attack delay 14. Assist 1. 1.7M HP.
+Phase 5 in [Plane of Time](/strategy/plane_of_time). He does not leash. Clear his room. He stays inactive until that trash is dead.
 
-Emotes raise his melee as the fight goes. Cure **Black Plague**. Move out of **Rain of Bile**.
+He is **Unslowable**. He rampages and dual wields, hits for 1600 on a 14 delay, assists at 1, and has 1.7M HP.
 
-**Black Plague** is a PBAE (700/tick + 80% snare, Disease -300, 18 disease, 20s recast). Cure disease.
+At **91%**, **71%**, and **56%** the sores burst and his melee climbs: 1800, then 2000, then 2200. At **46%**, **31%**, and **11%** he falters and it falls: 2000, then 1800, then 1700.
 
-**Rain of Bile** is a Targeted AE (975 DD + 275 mana, Poison -300, 60s recast).
+**Black Plague** reaches 500, so it hits the clerics at 115, and the wall does not stop it. Cure disease.
+
+**Black Plague** is a PBAE (700/tick + 80% snare, Disease -300, 18 disease, 20s recast).
+
+**Rain of Bile** is a Targeted AE (975 DD + 275 mana, Poison -300, 60s recast). It covers 300 around its target, which puts the heal team inside it. The wall does not stop it. Heal through it.
 

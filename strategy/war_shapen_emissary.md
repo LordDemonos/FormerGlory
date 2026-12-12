@@ -63,9 +63,13 @@ cover-img: /assets/img/strategy.webp
 <div class="ability-cell">NO LOITERING</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;War Shapen Emissary&gt; - CH Chain: 4sec, 6sec slowed, Hits 1286, Dual Wield, Slowable (75% mit), 200k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;War Shapen Emissary&gt; - CH Chain: 4sec, 6sec slowed, Hits 1286, Dual Wield, Slowable (75% mit), Three stops, Kill the pairs, 200k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 2. [Plane of Time](/strategy/plane_of_time). Three branches. Clear trash. A second wave and the named spawn. Fire and Water share a branch.
+<a href="/assets/img/Time-Map-Emissary.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Emissary.svg" alt="War Shapen Emissary positions"/>
+</a>
 
-He is **Slowable** (75% mit). Dual Wield. Hits 1286. Attack delay 18. Assist 50. 200k HP.
+Phase 2 in [Plane of Time](/strategy/plane_of_time). Fire and Water share a branch. He walks three stops, and each stop wakes a pair. He does not aggro until the last stop. Kill each pair. Slow them, and try mez and root. Fight him at that last stop.
+
+He is **Slowable** (75% mitigation). He dual wields, hits for 1286 on an 18 delay, assists at 50, and has 200k HP.
 

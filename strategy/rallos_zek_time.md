@@ -73,17 +73,21 @@ cover-img: /assets/img/Rallos-Zek-Time.png
 <div class="ability-cell">Immune to lull effects</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Rallos Zek&gt; - CH Chain: 1sec, Hits 2200, Rampage, Dual Wield, Unslowable, Adds at 90/75/50/25, Casts: Rage of Zek (PBAE, 400/tick + 50 mana/tick, Fire -100, 9 curse, 35s recast), Vindictive Strike (Single, 3500 DD + 20s stun, Magic -200, 3 min recast), Blind Rage (Self, 65% haste + ATK 250, Unresistable, 7 min recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Rallos Zek&gt; - CH Chain: 1sec, Hits 2200, Rampage, Dual Wield, Unslowable, AE rampage at 76%, Flurry at 51%, Adds at 91/76/51/26, Kill in the room, Dispel Blind Rage, Clerics at 115, Casts: Rage of Zek (PBAE 250, 400/tick + 50 mana/tick, Fire -100, 9 curse, 35s recast), Vindictive Strike (Single, 3500 DD + 20s stun, Magic -200, 3 min recast), Blind Rage (Self, 65% haste + ATK 250, Unresistable, 7 min recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 5. [Plane of Time](/strategy/plane_of_time). Defensive on the tank.
+<a href="/assets/img/Time-Map-Rallos.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Rallos.svg" alt="Rallos Zek positions"/>
+</a>
 
-He is **Unslowable**. Rampage. Dual Wield. Hits 2200. Attack delay 9. 1.7M HP.
+Phase 5 in [Plane of Time](/strategy/plane_of_time). Clear his room. He stays inactive until that trash is dead. Kill him in the room. If he gets more than 100 from his spawn, he ports home, wipes hate, and dispels himself. Keep defensive on the tank, and dispel **Blind Rage** before the pull.
 
-Adds at **90%** (4), **75%** (4), **50%** (4), **25%** (6). Kill them as they spawn.
+He is **Unslowable**. He rampages and dual wields, hits for 2200 on a 9 delay, and has 1.7M HP.
 
-**Rage of Zek** is a PBAE (400/tick + 50 mana/tick, Fire -100, 9 curse, 35s recast). Cure curse.
+Adds spawn at **91%** (4), **76%** (4), **51%** (4), and **26%** (6). Each one is a summoned boar or a summoned minion. He roars when they spawn. Kill them as they spawn. At **76%** he gains AE rampage. At **51%** he flurries and the single rampage turns off. AE rampage stays.
+
+**Rage of Zek** is a PBAE (400/tick + 50 mana/tick, Fire -100, 9 curse, 35s recast). It reaches 250, so it hits the clerics at 115, and the wall does not stop it. Cure curse.
 
 **Vindictive Strike** is a single (3500 DD + 20s stun, Magic -200, 3 min recast). Random raid member.
 
-**Blind Rage** is a self buff (65% haste + ATK 250 + AC -177, Unresistable, 7 min recast).
+**Blind Rage** is a self buff (65% haste + ATK 250 + AC -177, Unresistable, 7 min recast). Dispel it.
 

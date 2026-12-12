@@ -72,17 +72,31 @@ cover-img: /assets/img/Saryrn-Time.png
 <div class="ability-cell">Immune to lull effects</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Saryrn&gt; - CH Chain: 2sec, Hits 1853, Rampage, Dual Wield, Unslowable, Adds at 90/50/10, Casts: Torrent of Agony (Single, 1500 DD + 60% agro + 40% slow, Poison -300, 20 disease, 24s recast), Horrifying affliction (PBAE, 50% spell damage + 500 mana + 175/tick mana, Disease -300, 30s recast), Torrential Torment (PBAE, 45 mana/tick, Poison -450, 9 curse, 5 min recast), 1.4M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Saryrn&gt; - CH Chain: 2sec, Hits 1853, Rampage, Dual Wield, Unslowable, Adds at 95/50/10, South mez, North offtank, Kill on spawn, Clerics at 115, Casts: Torrent of Agony (Single, 1500 DD + 60% agro + 40% slow, Poison -300, 20 disease, 24s recast), Horrifying affliction (PBAE 500, 50% spell damage + 500 mana + 175/tick mana, Disease -300, 30s recast), Torrential Torment (PBAE 125, 45 mana/tick, Poison -450, 9 curse, 5 min recast), 1.4M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 4. [Plane of Time](/strategy/plane_of_time).
+<a href="/assets/img/Time-Map-Saryrn.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Saryrn.svg" alt="Saryrn positions"/>
+</a>
 
-She is **Unslowable**. Rampage. Dual Wield. Hits 1853. Attack delay 12. 1.4M HP.
+Phase 4 in [Plane of Time](/strategy/plane_of_time). Kill her on her spawn.
 
-Four adds at about **90%**, **50%**, and **10%**. Looking into the room, right side mezzable. Left side tank or CC. Kill them as they spawn or hold them to the end.
+She is **Unslowable**. She rampages and dual wields, hits for 1853 on a 12 delay, and has 1.4M HP.
 
-**Torrent of Agony** is a single (1500 DD + 60% agro + 40% slow, Poison -300, 20 disease, 24s recast). Cure disease.
+**Horrifying affliction** reaches 500, so it hits the clerics at 115, and the wall does not stop it. **Torrential Torment** reaches 125, so stand straight back from the tank.
 
-**Horrifying affliction** is a PBAE (50% spell damage + 500 mana + 175/tick mana, Disease -300, 30s recast).
+If she moves more than 140 east or north of her spawn, she ports home, wipes hate, and dispels herself.
+
+Four adds spawn at **95%**, **50%**, and **10%**. Offtank the north pair. The south pair is mezzable. Kill each wave as it spawns. Adds that get more than 200 from her spawn port home and run back to her.
+
+At **95%**, two **Mouth of Insanity** spawn to the north and two **Mouth of Dementia** spawn to the south.
+
+At **50%**, two **Tormentor** spawn to the north and two **Twisted Tormentor** spawn to the south.
+
+At **10%**, one of each spawns.
+
+**Torrent of Agony** is a single (1500 DD + 60% agro + 40% slow, Poison -300, 20 disease, 24s recast). Cure disease on the tank.
+
+**Horrifying affliction** is a PBAE (50% spell damage + 500 mana + 175/tick mana, Disease -300, 30s recast). Dispel it.
 
 **Torrential Torment** is a PBAE (45 mana/tick, Poison -450, 9 curse, 5 min recast). Cure curse.
 

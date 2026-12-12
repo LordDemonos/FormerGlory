@@ -73,15 +73,19 @@ cover-img: /assets/img/strategy.webp
 <div class="ability-cell">NO LOITERING</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Anar of Water&gt; - CH Chain: 2sec, Hits 1150, AE Rampage, Flurry, Dual Wield, Unslowable, Adds at 90/45, Casts: Aqueous flux (PBAE, 850 DD + 70% snare + 40% slow, Cold, 5 min recast), 250k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Anar of Water&gt; - CH Chain: 2sec, Hits 1150, Hits 1300 at 20%, AE Rampage, Flurry, Dual Wield, Unslowable, Adds at 90/45, Clerics at 115, Casts: Aqueous flux (PBAE 188, 850 DD + 70% snare + 40% slow, Cold, 5 min recast), 250k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Water trial. [Plane of Time](/strategy/plane_of_time). 18 people. 1 hour for all five trials.
+<a href="/assets/img/Time-Map-Anar.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Anar.svg" alt="Anar of Water positions"/>
+</a>
 
-**Anar of Water** is up with two **a triloun of water**. Two more **a deepwater triloun** at **90%** and **45%**. Six adds total. Kill adds first or CC them and burn Anar.
+Water trial in [Plane of Time](/strategy/plane_of_time). Eighteen people, and one hour for all five trials.
 
-First two Unmezzable. Sometimes rootable. Last four mez or root. It changes each run. Adds are **Slowable**. Anar is not.
+**Anar of Water** is up with two **a triloun of water**. Two more **a deepwater triloun** spawn at **90%** and **45%**, six adds in all. Kill the adds first, or CC them and burn Anar.
 
-He is **Unslowable**. AE Rampage. Flurry. Dual Wield. Hits 1150. Attack delay 17. 250k HP.
+The first two are unmezzable and sometimes rootable. The last four mez or root, and it changes each run. The adds are **Slowable**. Anar is not.
 
-**Aqueous flux** is a PBAE (850 DD + 70% snare + 40% slow, Cold, 5 min recast).
+He is **Unslowable**. He AE rampages, flurries, and dual wields, hits for 1150 on a 17 delay, and has 250k HP. At **20%** he hits 1300.
+
+**Aqueous flux** is a PBAE (850 DD + 70% snare + 40% slow, Cold, 5 min recast). It reaches 188, so it hits the clerics at 115, and the wall does not stop it.
 

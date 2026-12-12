@@ -72,21 +72,25 @@ cover-img: /assets/img/strategy.webp
 <div class="ability-cell">NO LOITERING</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Rythor of the Undead&gt; - CH Chain: 2sec, 3sec slowed, Hits 1150, AE Rampage, Flurry, Dual Wield, Slowable (75% mit), Four waves, Casts: Insidious Calamity (PBAE, 575 DD + 350/tick + 50% mana cost, Cold, 3 min recast), Insipid Decay (Single, 1000 DD + 5s stun, Disease -150, 5 min recast), 250k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Rythor of the Undead&gt; - CH Chain: 2sec, 3sec slowed, Hits 1150, AE Rampage, Flurry, Dual Wield, Slowable (75% mit), Four waves, Clerics at 115, Casts: Insidious Calamity (PBAE 188, 575 DD + 350/tick + 50% mana cost, Cold, 3 min recast), Insipid Decay (Single, 1000 DD + 5s stun, Disease -150, 5 min recast), 250k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Undead trial. [Plane of Time](/strategy/plane_of_time). 18 people. 1 hour for all five trials. Four waves. Trash is **Slowable**.
+<a href="/assets/img/Time-Map-Rythor.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Rythor.svg" alt="Rythor of the Undead positions"/>
+</a>
 
-Wave 1: three **an undead guardian**. Unmezzable. Rootable.
+Undead trial in [Plane of Time](/strategy/plane_of_time). Eighteen people, and one hour for all five trials. There are four waves, and the trash is **Slowable**.
 
-Wave 2: four **an undead guardian**. Unmezzable. Rootable.
+Wave 1 is three **an undead guardian**. They are unmezzable and rootable.
 
-Wave 3: four **an undead guardian**. Mezzable.
+Wave 2 is four **an undead guardian**. They are unmezzable and rootable.
 
-Wave 4: two **an undead protector** and **Rythor of the Undead**.
+Wave 3 is four **an undead guardian**. They are mezzable.
 
-He is **Slowable** (75% mit). AE Rampage. Flurry. Dual Wield. Hits 1150. Attack delay 17. 250k HP.
+Wave 4 is two **an undead protector** and **Rythor of the Undead**.
 
-**Insidious Calamity** is a PBAE (575 DD + 350/tick + 50% mana cost, Cold, 3 min recast).
+He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, hits for 1150 on a 17 delay, and has 250k HP.
+
+**Insidious Calamity** is a PBAE (575 DD + 350/tick + 50% mana cost, Cold, 3 min recast). It reaches 188, so it hits the clerics at 115, and the wall does not stop it.
 
 **Insipid Decay** is a single (1000 DD + 5s stun, Disease -150, 5 min recast).
 

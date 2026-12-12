@@ -2747,3 +2747,23 @@ body.game-portal .nav-game-name {
     grid-template-columns: 1fr 1fr;
   }
 }
+
+.intro-header.big-img > .intro-header-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center center;
+  z-index: 0;
+}
+
+.intro-header.big-img > .container-md {
+  position: relative;
+  z-index: 1;
+}
+
+.intro-header.big-img > .img-desc {
+  z-index: 1;
+}

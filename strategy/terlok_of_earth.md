@@ -65,13 +65,17 @@ cover-img: /assets/img/strategy.webp
 <div class="ability-cell">NO LOITERING</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Terlok of Earth&gt; - CH Chain: 4sec, 6sec slowed, Hits 1155, Dual Wield, Slowable (25% mit), Kill rubble then assassins then boss, 250k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Terlok of Earth&gt; - CH Chain: 4sec, 6sec slowed, Hits 1155, Dual Wield, Slowable (25% mit), 2-4 assassins per rubble, Boss on the 6th assassin, 250k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Earth trial. [Plane of Time](/strategy/plane_of_time). 18 people. 1 hour for all five trials.
+<a href="/assets/img/Time-Map-Terlok.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Terlok.svg" alt="Terlok of Earth positions"/>
+</a>
 
-Three **a pile of living rubble**. Unmezzable. Unrootable. Tank them. Each death spawns **a rock shaped assassin**. Mezzable. Unrootable. Kill the assassins before the next rubble.
+Earth trial in [Plane of Time](/strategy/plane_of_time). Eighteen people, and one hour for all five trials.
 
-**Terlok of Earth** spawns. Kill him. Finish leftover trash.
+Three **a pile of living rubble** are up. They are unmezzable and unrootable, so tank them. Each death spawns two to four **a rock shaped assassin**. The assassins are mezzable and unrootable, so mez them.
 
-He is **Slowable** (25% mit). Dual Wield. Hits 1155. Attack delay 16. 250k HP.
+**Terlok of Earth** spawns when the sixth assassin dies. More assassins can still be up. Kill him, then finish the rest.
+
+He is **Slowable** (25% mitigation). He dual wields, hits for 1155 on a 16 delay, and has 250k HP.
 

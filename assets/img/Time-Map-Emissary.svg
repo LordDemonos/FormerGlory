@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560">
+<rect width="100%" height="100%" fill="#efe6d2"/>
+<text x="16" y="22" fill="#3a3428" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">War Shapen Emissary</text>
+<polygon points="848,14 858,34 838,34" fill="#3a3428"/>
+<text x="844" y="48" fill="#3a3428" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">N</text>
+<g fill="none" stroke="#1a8f9c" stroke-width="2" stroke-linejoin="round">
+<line x1="389.9" y1="518.0" x2="388.7" y2="512.2"/>
+<line x1="388.7" y1="512.2" x2="361.8" y2="468.2"/>
+<line x1="361.8" y1="468.2" x2="308.2" y2="414.5"/>
+<line x1="308.2" y1="414.5" x2="269.8" y2="404.9"/>
+<line x1="269.8" y1="404.9" x2="231.5" y2="397.2"/>
+<line x1="231.5" y1="397.2" x2="198.9" y2="378.1"/>
+<line x1="198.9" y1="378.1" x2="139.5" y2="383.8"/>
+<line x1="139.5" y1="383.8" x2="139.5" y2="385.8"/>
+<line x1="139.5" y1="385.8" x2="139.5" y2="360.8"/>
+<line x1="139.5" y1="360.8" x2="143.3" y2="307.2"/>
+<line x1="143.3" y1="307.2" x2="118.4" y2="312.9"/>
+<line x1="118.4" y1="312.9" x2="122.2" y2="372.3"/>
+<line x1="122.2" y1="372.3" x2="122.2" y2="383.8"/>
+<line x1="122.2" y1="383.8" x2="62.8" y2="383.8"/>
+<line x1="62.8" y1="383.8" x2="36.0" y2="388.9"/>
+<line x1="36.0" y1="181.5" x2="62.8" y2="178.8"/>
+<line x1="62.8" y1="178.8" x2="122.2" y2="163.4"/>
+<line x1="122.2" y1="163.4" x2="122.2" y2="184.5"/>
+<line x1="122.2" y1="184.5" x2="118.4" y2="238.2"/>
+<line x1="118.4" y1="238.2" x2="143.3" y2="240.1"/>
+<line x1="143.3" y1="240.1" x2="139.5" y2="186.4"/>
+<line x1="139.5" y1="186.4" x2="139.5" y2="165.3"/>
+<line x1="139.5" y1="165.3" x2="239.2" y2="155.8"/>
+<line x1="239.2" y1="155.8" x2="264.1" y2="155.8"/>
+<line x1="264.1" y1="155.8" x2="298.6" y2="157.7"/>
+<line x1="298.6" y1="157.7" x2="329.2" y2="173.0"/>
+<line x1="329.2" y1="173.0" x2="359.9" y2="203.7"/>
+<line x1="359.9" y1="203.7" x2="396.3" y2="217.1"/>
+<line x1="396.3" y1="217.1" x2="436.6" y2="201.8"/>
+<line x1="436.6" y1="201.8" x2="478.8" y2="209.4"/>
+<line x1="478.8" y1="209.4" x2="499.8" y2="234.3"/>
+<line x1="499.8" y1="234.3" x2="515.2" y2="272.7"/>
+<line x1="515.2" y1="272.7" x2="515.2" y2="305.2"/>
+<line x1="515.2" y1="305.2" x2="559.2" y2="357.0"/>
+<line x1="559.2" y1="357.0" x2="551.6" y2="393.4"/>
+<line x1="551.6" y1="393.4" x2="611.0" y2="458.4"/>
+</g>
+<polyline points="168.2,278.4 225.8,274.6 329.2,276.5 448.1,372.3 331.2,314.8" fill="none" stroke="#8a5a12" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="225.8" cy="274.6" r="13" fill="#3d4a3a" stroke="#2a2418" stroke-width="1"/>
+<text x="225.8" y="275.6" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="Segoe UI, sans-serif" font-size="9" font-weight="700">1</text>
+<text x="242.8" y="278.6" fill="#2a2418" stroke="#efe6d2" stroke-width="3" paint-order="stroke" font-family="Segoe UI, sans-serif" font-size="13">Stop 1</text>
+<circle cx="329.2" cy="276.5" r="13" fill="#3d4a3a" stroke="#2a2418" stroke-width="1"/>
+<text x="329.2" y="277.5" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="Segoe UI, sans-serif" font-size="9" font-weight="700">2</text>
+<text x="346.2" y="280.5" fill="#2a2418" stroke="#efe6d2" stroke-width="3" paint-order="stroke" font-family="Segoe UI, sans-serif" font-size="13">Stop 2</text>
+<circle cx="448.1" cy="372.3" r="13" fill="#3d4a3a" stroke="#2a2418" stroke-width="1"/>
+<text x="448.1" y="373.3" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="Segoe UI, sans-serif" font-size="9" font-weight="700">3</text>
+<text x="465.1" y="376.3" fill="#2a2418" stroke="#efe6d2" stroke-width="3" paint-order="stroke" font-family="Segoe UI, sans-serif" font-size="13">Stop 3</text>
+<circle cx="331.2" cy="314.8" r="15" fill="#8b1e1e" stroke="#2a2418" stroke-width="1"/>
+<text x="331.2" y="315.8" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="Segoe UI, sans-serif" font-size="9" font-weight="700"></text>
+<text x="350.2" y="302.8" fill="#2a2418" stroke="#efe6d2" stroke-width="3" paint-order="stroke" font-family="Segoe UI, sans-serif" font-size="13">Fight here</text>
+<circle cx="290.0" cy="305.6" r="13" fill="#946b29" stroke="#2a2418" stroke-width="1"/>
+<text x="290.0" y="306.6" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="Segoe UI, sans-serif" font-size="9" font-weight="700">WAR</text>
+<text x="307.0" y="309.6" fill="#2a2418" stroke="#efe6d2" stroke-width="3" paint-order="stroke" font-family="Segoe UI, sans-serif" font-size="13">Main tank</text>
+<circle cx="90.4" cy="319.9" r="13" fill="#30388c" stroke="#2a2418" stroke-width="1"/>
+<text x="90.4" y="320.9" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="Segoe UI, sans-serif" font-size="9" font-weight="700">CLR</text>
+<text x="107.4" y="323.9" fill="#2a2418" stroke="#efe6d2" stroke-width="3" paint-order="stroke" font-family="Segoe UI, sans-serif" font-size="13">Clerics 115</text>
+</svg>

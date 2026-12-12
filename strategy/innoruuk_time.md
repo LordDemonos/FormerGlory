@@ -71,15 +71,19 @@ cover-img: /assets/img/Innoruuk-Time.png
 <div class="ability-cell">Immune to lull effects</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Innoruuk&gt; - CH Chain: 1sec, Hits 2106, Rampage, Dual Wield, Unslowable, Adds at 80/20, Casts: Seething Hatred (PBAE, 550/tick + 75% agro + fear, Fire -200, 4 min recast), Barrier of Hatred (Self, 225 DS + 1800 absorb, 7 min recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Innoruuk&gt; - CH Chain: 1sec, Hits 2106, Rampage, Dual Wield, Unslowable, Adds at 81/21, Kill in the room, Dispel Barrier, Clerics at 115, Casts: Seething Hatred (PBAE 125, 550/tick + 75% agro + fear, Fire -200, 4 min recast), Barrier of Hatred (Self, 225 DS + 1800 absorb, 7 min recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 5. [Plane of Time](/strategy/plane_of_time). Knight with fear immunity on tank. Healers can heal through the wall from the Quarm click room.
+<a href="/assets/img/Time-Map-Innoruuk.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Innoruuk.svg" alt="Innoruuk positions"/>
+</a>
 
-He is **Unslowable**. Rampage. Dual Wield. Hits 2106. Attack delay 11. 1.7M HP.
+Phase 5 in [Plane of Time](/strategy/plane_of_time). Clear his room. He stays inactive until that trash is dead. Kill him in the room. If he gets more than 130 from his spawn, he ports home, wipes hate, and dispels himself. Put a knight with fear immunity on the tank.
 
-Adds at **80%** (3) and **20%** (4). Kill them or root them. Slow the adds.
+He is **Unslowable**. He rampages and dual wields, hits for 2106 on an 11 delay, and has 1.7M HP.
+
+At **81%** he spawns two **guardian of the dark prince** and one **hatebringer**. At **21%** he spawns two guardians and two hatebringers. Kill them or root them, and slow the adds. Adds that get more than 200 from him port home and run back.
 
 Dispel **Barrier of Hatred** (self, 225 DS + 1800 absorb). Melee will pincushion it.
 
-**Seething Hatred** is a PBAE (550/tick + 75% agro + fear, Fire -200, 4 min recast).
+**Seething Hatred** is a PBAE (550/tick + 75% agro + fear, Fire -200, 4 min recast). It reaches 125, so stand straight back from the tank at 115. The wall does not stop the spell. Heals go through the wall, and they still have to land inside 115.
 

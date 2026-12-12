@@ -77,11 +77,17 @@ cover-img: /assets/img/strategy.webp
 <div class="ability-cell">NO LOITERING</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Ralthos Enrok&gt; - CH Chain: 2sec, Hits 1150, Flurry, Dual Wield, Unslowable, Casts: Unholy Aura (PBAE, 800 DD + ATK/AGI/STR/STA -90, Unresistable, 5 min recast), 250k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Ralthos Enrok&gt; - CH Chain: 2sec, Hits 1150, Flurry, Dual Wield, Unslowable, Adds at 75/25, Clerics at 115, Casts: Unholy Aura (PBAE 188, 800 DD + ATK/AGI/STR/STA -90, Unresistable, 5 min recast), 250k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 2. [Plane of Time](/strategy/plane_of_time). Three branches. Clear trash. A second wave and the named spawn. Undead is its own branch.
+<a href="/assets/img/Time-Map-Ralthos.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Ralthos.svg" alt="Ralthos Enrok positions"/>
+</a>
 
-He is **Unslowable**. Flurry. Dual Wield. Hits 1150. Attack delay 16. 250k HP.
+Phase 2 in [Plane of Time](/strategy/plane_of_time). Undead is its own branch. It starts with two guardians. When both die, two more spawn. When both of those die, four skeletons and a wizard spawn. When those five die, he spawns. Slow the adds, and try mez and root.
 
-**Unholy Aura** is a PBAE (800 DD + ATK/AGI/STR/STA -90, Unresistable, 5 min recast).
+He is **Unslowable**. He flurries and dual wields, hits for 1150 on a 16 delay, and has 250k HP.
+
+Two **summoned guardians** spawn at **75%** and two more at **25%**. If he dies before a wave, the missing pair still spawns.
+
+**Unholy Aura** is a PBAE (800 DD + ATK/AGI/STR/STA -90, Unresistable, 5 min recast). It reaches 188, so it hits the clerics at 115, and the wall does not stop it.
 

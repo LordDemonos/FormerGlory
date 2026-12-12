@@ -69,11 +69,15 @@ cover-img: /assets/img/strategy.webp
 <div class="ability-cell">NO LOITERING</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Avatar of the Elements&gt; - CH Chain: 2sec, 3sec slowed, Hits 1842, Dual Wield, Slowable (20% mit), Procs: Crumbling Earth Breath (PBAE, 1100 DD + 60% snare, Magic -300, 18s recast), 700k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Avatar of the Elements&gt; - CH Chain: 2sec, 3sec slowed, Hits 1842, Dual Wield, Slowable (20% mit), Clerics at 115, Procs: Crumbling Earth Breath (PBAE 313, 1100 DD + 60% snare, Magic -300, 18s recast), 700k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 3. [Plane of Time](/strategy/plane_of_time). Eight trash waves. Then **Avatar of the Elements** and **[Supernatural Guardian](/strategy/supernatural_guardian)** at the portal. Shared Phase 3 loot includes **Ossein of Limitless Time**.
+<a href="/assets/img/Time-Map-Avatar.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Avatar.svg" alt="Phase 3 positions"/>
+</a>
 
-He is **Slowable** (20% mit). Dual Wield. Hits 1842. Attack delay 14. Assist 100. 700k HP. Split him from **Supernatural Guardian**.
+Phase 3 in [Plane of Time](/strategy/plane_of_time). Eight trash waves, then **Avatar of the Elements** and **[Supernatural Guardian](/strategy/supernatural_guardian)** at the portal. Shared Phase 3 loot includes **Ossein of Limitless Time**.
 
-**Crumbling Earth Breath** is a proc (PBAE, 1100 DD + 60% snare, Magic -300, 18s recast).
+He is **Slowable** (20% mitigation). He dual wields, hits for 1842 on a 14 delay, assists at 100, and has 700k HP. Split him from **Supernatural Guardian**.
+
+**Crumbling Earth Breath** is a proc (PBAE, 1100 DD + 60% snare, Magic -300, 18s recast). It reaches 313, so it hits the clerics at 115.
 

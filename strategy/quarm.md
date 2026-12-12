@@ -75,17 +75,23 @@ cover-img: /assets/img/Quarm.png
 <div class="ability-cell">Immune to lull effects</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Quarm&gt; - CH Chain: 1sec, 2sec slowed, Hits 3800, AE Rampage, Dual Wield, Slowable (25% mit), Re-slow at 75/50/25, Mez vortices, Casts: Epoch Conviction (PBAE, 20% slow + 20% spell haste + 100/tick + 100 mana/tick, Magic -300, 36 curse, 60s recast), Infernal Flames (PBAE, 3000 DD, Fire -250, 60s recast), Glacier Breath (PBAE, 100 DD + 20% snare, Cold -300, 36 curse, 60s recast), Venomed Mist (PBAE, 500/tick + 500 mana/tick, Poison -300, 36 poison, 60s recast), Plagued Earth (PBAE, 3000 DD + snare, Disease -250, 36 disease, 60s recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Quarm&gt; - CH Chain: 1sec, 2sec slowed, Hits 3800, AE Rampage, Dual Wield, Slowable (25% mit), Re-slow at 75/50/25, Clerics at 115, Rangers with the raid, Mez vortices, Casts: Epoch Conviction (PBAE 532, 20% slow + 20% spell haste + 100/tick + 100 mana/tick, Magic -300, 36 curse, 60s recast), Infernal Flames (PBAE 532, 3000 DD, Fire -250, 60s recast), Glacier Breath (PBAE 532, 100 DD + 20% snare, Cold -300, 36 curse, 60s recast), Venomed Mist (PBAE 532, 500/tick + 500 mana/tick, Poison -300, 36 poison, 60s recast), Plagued Earth (PBAE 532, 3000 DD + snare, Disease -250, 36 disease, 60s recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Phase 6. [Plane of Time](/strategy/plane_of_time). 2 hours plus leftover.
+<a href="/assets/img/Time-Map-Quarm.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Quarm.svg" alt="Quarm positions"/>
+</a>
 
-He is **Slowable** (25% mit). AE Rampage. Dual Wield. Hits 3800. Attack delay 38. 1.7M HP.
+Phase 6 in [Plane of Time](/strategy/plane_of_time). You get 2 hours, plus whatever time is left.
 
-Mez **a time vortex**. They proc **Time Warp** (single, 50% slow + 50% spell haste, 36 disease). Cure disease.
+He is **Slowable** (25% mitigation). He AE rampages and dual wields, hits for 3800 on a 38 delay, and has 1.7M HP.
+
+His breaths reach 532, so they hit the clerics at 115, and the wall does not stop them. Rangers stand with the raid. A ranger between 400 and 500 is outside heal range, and a vortex lands on a ranger standing there.
+
+Every 25 seconds, two vortices spawn on him, one lands on a random player within 600, and one lands on a ranger standing between 400 and 500. Mez **a time vortex**. They despawn when he drops combat. They proc **Time Warp** (single, 50% slow + 50% spell haste, 36 disease). Cure disease.
 
 ![A-Time-Vortex](/assets/img/A-Time-Vortex.jpg)
 
-**75%**, **50%**, **25%:** a head dies. **Balance of the Nameless** strips his debuffs. Slow him again. Debuff him again.
+Around **75%**, **50%**, and **25%**, a head dies. **Balance of the Nameless** strips his debuffs, so slow him again and put the other debuffs back on.
 
 **Epoch Conviction** is a PBAE (20% slow + 20% spell haste + 100/tick + 100 mana/tick, Magic -300, 36 curse, 60s recast). Cure curse.
 

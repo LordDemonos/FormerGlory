@@ -73,17 +73,21 @@ cover-img: /assets/img/strategy.webp
 <div class="ability-cell">NO LOITERING</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Neimon of Air&gt; - CH Chain: 2sec, 3sec slowed, Hits 1150, AE Rampage, Flurry, Dual Wield, Slowable (75% mit), Dispel, Kill boss then adds, Casts: Caustic Aura (Self, 125 DS), Caustic Atmosphere (PBAE, 550 DD + 25% slow + 25% spell haste, Poison -150, 3 min recast), 200k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Neimon of Air&gt; - CH Chain: 2sec, 3sec slowed, Hits 1150, AE Rampage, Flurry, Dual Wield, Slowable (75% mit), Dispel, Kill boss then adds, Clerics at 115, Casts: Caustic Aura (Self, 125 DS), Caustic Atmosphere (PBAE 188, 550 DD + 25% slow + 25% spell haste, Poison -150, 3 min recast), 200k HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Air trial. [Plane of Time](/strategy/plane_of_time). 18 people. 1 hour for all five trials.
+<a href="/assets/img/Time-Map-Neimon.svg" target="_blank">
+  <img src="/assets/img/Time-Map-Neimon.svg" alt="Neimon of Air positions"/>
+</a>
 
-Wave 1: four **An Air Phoenix Noble**. Root, mez, or neither. It changes each run.
+Air trial in [Plane of Time](/strategy/plane_of_time). Eighteen people, and one hour for all five trials.
 
-Wave 2: four **Servitor of Xegony** and **Neimon of Air** on the back wall. Inner two mezzable. Outer two root or offtank. Kill Neimon first. Then the rooted birds. Then the mezzed birds.
+Wave 1 is four **An Air Phoenix Noble**. Root them, mez them, or leave them if neither lands. It changes each run.
 
-He is **Slowable** (75% mit). AE Rampage. Flurry. Dual Wield. Hits 1150. Attack delay 17. 200k HP.
+Wave 2 puts four **Servitor of Xegony** and **Neimon of Air** on the back wall. Mez the inner two. Root or offtank the outer two. Kill Neimon first, then the rooted birds, then the mezzed birds.
+
+He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, hits for 1150 on a 17 delay, and has 200k HP.
 
 Dispel **Caustic Aura** (self, 125 DS).
 
-**Caustic Atmosphere** is a PBAE (550 DD + 25% slow + 25% spell haste, Poison -150, 3 min recast).
+**Caustic Atmosphere** is a PBAE (550 DD + 25% slow + 25% spell haste, Poison -150, 3 min recast). It reaches 188, so it hits the clerics at 115, and the wall does not stop it.
 

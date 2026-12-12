@@ -18,6 +18,11 @@
 
 <header class="header-section {% if page.cover-img %}has-img{% endif %}">
 <div class="intro-header {% if page.cover-img %} big-img {% endif %}">
+  {% if page.cover-img %}
+    {% unless page.cover-img.first %}
+  <img class="intro-header-img" src="{{ page.cover-img | relative_url }}" alt="" fetchpriority="high">
+    {% endunless %}
+  {% endif %}
   {% if page.cover-img or page.title %}
   <div class="container-md">
     <div class="row">
