@@ -68,7 +68,7 @@ cover-img: /assets/img/strategy.webp
   <img src="/assets/img/Time-Map-Overseer.svg" alt="Earthen Overseer positions"/>
 </a>
 
-Phase 2 in [Plane of Time](/strategy/plane_of_time). Air and Earth share a branch. He walks three stops, and each stop wakes a pair. He does not aggro until the last stop. Kill each pair. Slow them, and try mez and root. Fight him at that last stop.
+Phase 2 in [Plane of Time](/strategy/plane_of_time). Air and Earth share a branch. He walks three stops, and each stop wakes a pair. He does not aggro until the last stop. The stops wake, in order, **[An Elemental Stonefist](https://www.pqdi.cc/npc/223047)**, **[An Unholy Rock Fiend](https://www.pqdi.cc/npc/223045)**, and **[Champion of Korascian](https://www.pqdi.cc/npc/223051)**. Kill each pair. Slow them. Mez or root only to split them. Fight him at that last stop.
 
 He is **Slowable** (75% mitigation) and mezzable. He dual wields, hits for 1462 on a 14 delay, assists at 50, and has 200k HP.
 

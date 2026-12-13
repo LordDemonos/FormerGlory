@@ -17,7 +17,7 @@ Zone in from **[Tower of Solusek Ro](/strategy/tower_of_solusek_ro)** by droppin
 
 Kill **[Guardian of Doomfire](/strategy/guardian_of_doomfire)** at the tables to start. Clear the trash packs to the castle. Kill the four lords. Pull the four castle nameds out of the castle. The fourth castle death spawns **[Fennin Ro the Tyrant of Fire](/strategy/fennin_ro)** on his throne. Hail the Planar Projection. He always drops **Globe of Dancing Flame**. Combine it with the other three elemental essences in an **Odylic Vial** for Plane of Time.
 
-Trash respawns in **25 minutes 30 seconds**. Outdoor nameds respawn in **2 days and 18 hours**. If Fennin dies, Guardian of Doomfire returns in **5 days and 18 hours**. Loot lockout is **5 days and 18 hours**. If the event fails, Guardian of Doomfire returns in **18 hours**. The event clock pauses while participating NPCs are in combat. When Fennin spawns, the event gets **2** more hours, once per attempt.
+Trash respawns in **25 minutes 30 seconds**. Outdoor nameds respawn in **2 days and 18 hours**. If Fennin dies, Guardian of Doomfire returns in **5 days and 18 hours**. Loot lockout is **5 days and 18 hours**. If the event fails, Guardian of Doomfire returns in **18 hours**. The event runs **4 hours and 51 minutes**. The clock keeps running in combat, including after he spawns.
 
 ## [Guardian of Doomfire](/strategy/guardian_of_doomfire)
 
@@ -83,13 +83,17 @@ The fourth death spawns Fennin on his throne. **Elite guardians of Ro** (76.2k, 
 
 ## Fennin Ro the Tyrant of Fire
 
-Tank **[Fennin Ro the Tyrant of Fire](/strategy/fennin_ro)** in the outside corner of the steps. Keep him off idle elite guardians. Melee stay max range. Clerics stay max range.
+Tank **[Fennin Ro the Tyrant of Fire](/strategy/fennin_ro)** in the outside corner of the south steps. Keep him off the elite guardians on the bridge. Melee stay max range. Clerics at 115.
 
-He is **Reverse Slow**. Do not slow him. AE Rampage. Dual Wield. Hits 1962. Attack delay 16. 1M HP.
+He is **Reverse Slow**. Do not slow him. He AE rampages and dual wields, hits for 1962 on a 16 delay, and has 1M HP.
 
-**Cataclysm of Ro** is a PBAE (3000 DD + 100 HP/tick + 100 mana/tick, Fire -700, 18 curse, AoE 100, 60s recast). Cure curse.
+**Cataclysm of Ro** is a PBAE (3000 DD + 100 HP/tick + 100 mana/tick, Fire -700, 18 curse, 60s recast). It reaches 125, so it hits the clerics at 115, and the wall does not stop it. Cure curse.
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box-fennin">&lt;Fennin Ro the Tyrant of Fire&gt; - CH Chain: 2sec, Hits 1962, AE Rampage, Dual Wield, Reverse Slow, Tank corner of steps, Keep off idle elites, Melee max range, Casts: Cataclysm of Ro (PBAE, 3000 DD + 100 HP/tick + 100 mana/tick, Fire -700, 18 curse, 60s recast), 1M HP</pre><button class="copy-button" onclick="copyText('copy-box-fennin')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box-fennin">&lt;Fennin Ro the Tyrant of Fire&gt; - CH Chain: 2sec, Hits 1962, AE Rampage, Dual Wield, Reverse Slow, Tank corner of steps, Keep off idle elites, Clock does not pause, Melee max range, Clerics at 115, Casts: Cataclysm of Ro (PBAE, 3000 DD + 100 HP/tick + 100 mana/tick, Fire -700, 18 curse, 60s recast), 1M HP</pre><button class="copy-button" onclick="copyText('copy-box-fennin')">Copy to Clipboard</button></div>
+
+<a href="/assets/img/Fire-Map-Fennin.svg" target="_blank">
+  <img src="/assets/img/Fire-Map-Fennin.svg" alt="Fennin Ro positions"/>
+</a>
 
 Hail the Planar Projection. He always drops **Globe of Dancing Flame**.
 

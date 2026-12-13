@@ -69,7 +69,7 @@ cover-img: /assets/img/strategy.webp
   <img src="/assets/img/Time-Map-Windshapen.svg" alt="Windshapen Warlord positions"/>
 </a>
 
-Phase 2 in [Plane of Time](/strategy/plane_of_time). Air and Earth share a branch. He walks three stops, and each stop wakes a pair. He does not aggro until the last stop. Kill each pair. Slow them, and try mez and root. Fight him at that last stop.
+Phase 2 in [Plane of Time](/strategy/plane_of_time). Air and Earth share a branch. He walks three stops, and each stop wakes a pair. He does not aggro until the last stop. The stops wake, in order, **[Champion of Korascian](https://www.pqdi.cc/npc/223053)**, **[An Unholy Rock Fiend](https://www.pqdi.cc/npc/223045)**, and **[An Elemental Stonefist](https://www.pqdi.cc/npc/223049)**. Kill each pair. Slow them. Mez or root only to split them. Fight him at that last stop.
 
 He is **Slowable** (75% mitigation). He dual wields, hits for 1286 on an 18 delay, assists at 50, and has 200k HP.
 

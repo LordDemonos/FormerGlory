@@ -81,9 +81,7 @@ cover-img: /assets/img/strategy.webp
 
 Water trial in [Plane of Time](/strategy/plane_of_time). Eighteen people, and one hour for all five trials.
 
-**Anar of Water** is up with two **a triloun of water**. Two more **a deepwater triloun** spawn at **90%** and **45%**, six adds in all. Kill the adds first, or CC them and burn Anar.
-
-The first two are unmezzable and sometimes rootable. The last four mez or root, and it changes each run. The adds are **Slowable**. Anar is not.
+**Anar of Water** is up with two **[a triloun gatherer](https://www.pqdi.cc/npc/223035)**. Two **[a deepwater triloun](https://www.pqdi.cc/npc/223033)** spawn at **90%** and two more at **45%**. Kill the adds. The first two are unmezzable and sometimes rootable. The last four mez or root, and it changes each run. A mezzed or rooted one stays that way until he dies, then kill it. The adds are **Slowable**. Anar is not.
 
 He is **Unslowable**. He AE rampages, flurries, and dual wields, hits for 1150 on a 17 delay, and has 250k HP. At **20%** he hits 1300.
 

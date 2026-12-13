@@ -81,7 +81,7 @@ Phase 5 in [Plane of Time](/strategy/plane_of_time). Clear his room. He stays in
 
 He is **Unslowable**. He rampages and dual wields, hits for 2106 on an 11 delay, and has 1.7M HP.
 
-At **81%** he spawns two **guardian of the dark prince** and one **hatebringer**. At **21%** he spawns two guardians and two hatebringers. Kill them or root them, and slow the adds. Adds that get more than 200 from him port home and run back.
+At **81%** he spawns two **[guardian of the dark prince](https://www.pqdi.cc/npc/223156)** and one **[hatebringer](https://www.pqdi.cc/npc/223157)**. At **21%** he spawns two guardians and two hatebringers. Kill them as they spawn. Root only holds one until the offtank has it. Slow the adds. Adds that get more than 200 from him port home and run back.
 
 Dispel **Barrier of Hatred** (self, 225 DS + 1800 absorb). Melee will pincushion it.
 

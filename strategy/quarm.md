@@ -87,7 +87,7 @@ He is **Slowable** (25% mitigation). He AE rampages and dual wields, hits for 38
 
 His breaths reach 532, so they hit the clerics at 115, and the wall does not stop them. Rangers stand with the raid. A ranger between 400 and 500 is outside heal range, and a vortex lands on a ranger standing there.
 
-Every 25 seconds, two vortices spawn on him, one lands on a random player within 600, and one lands on a ranger standing between 400 and 500. Mez **a time vortex**. They despawn when he drops combat. They proc **Time Warp** (single, 50% slow + 50% spell haste, 36 disease). Cure disease.
+Every 25 seconds, two vortices spawn on him, one lands on a random player within 600, and one lands on a ranger standing between 400 and 500. Mez **[a time vortex](https://www.pqdi.cc/npc/223158)** and leave it. They despawn when he drops combat. They proc **Time Warp** (single, 50% slow + 50% spell haste, 36 disease). Cure disease.
 
 ![A-Time-Vortex](/assets/img/A-Time-Vortex.jpg)
 

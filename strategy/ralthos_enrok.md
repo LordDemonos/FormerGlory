@@ -83,11 +83,11 @@ cover-img: /assets/img/strategy.webp
   <img src="/assets/img/Time-Map-Ralthos.svg" alt="Ralthos Enrok positions"/>
 </a>
 
-Phase 2 in [Plane of Time](/strategy/plane_of_time). Undead is its own branch. It starts with two guardians. When both die, two more spawn. When both of those die, four skeletons and a wizard spawn. When those five die, he spawns. Slow the adds, and try mez and root.
+Phase 2 in [Plane of Time](/strategy/plane_of_time). Undead is its own branch. It starts with two **[an undead guardian](https://www.pqdi.cc/npc/223055)**. When both die, two more spawn. When both of those die, four **[skeletons](https://www.pqdi.cc/npc/223058)** and a **[wizard](https://www.pqdi.cc/npc/223057)** spawn. Kill them. Mez and root only split them. When those five die, he spawns.
 
 He is **Unslowable**. He flurries and dual wields, hits for 1150 on a 16 delay, and has 250k HP.
 
-Two **summoned guardians** spawn at **75%** and two more at **25%**. If he dies before a wave, the missing pair still spawns.
+Two **[a summoned guardian](https://www.pqdi.cc/npc/223059)** spawn at **75%** and two more at **25%**. Kill them. If he dies before a wave, the missing pair still spawns.
 
 **Unholy Aura** is a PBAE (800 DD + ATK/AGI/STR/STA -90, Unresistable, 5 min recast). It reaches 188, so it hits the clerics at 115, and the wall does not stop it.
 

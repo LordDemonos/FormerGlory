@@ -21,9 +21,9 @@ Time A and Time B each hold **90** players. A Phase 1 trial takes eighteen peopl
 
 ![Time-Air-Wave-2](/assets/img/Time-Air-Wave-2.jpg)
 
-Wave 1 is four **An Air Phoenix Noble**. Root them, mez them, or leave them if neither lands.
+Wave 1 is four **[An Air Phoenix Noble](https://www.pqdi.cc/npc/223038)**. Root them or mez them and leave them until he dies, then kill them. If neither lands, leave them.
 
-Wave 2 puts four **Servitor of Xegony** and Neimon on the back wall. Mez the inner two. Root or offtank the outer two, and kill Neimon first. Dispel **Caustic Aura**. **Caustic Atmosphere** reaches 188, so it hits the clerics at 115, and the wall does not stop it.
+Wave 2 puts four **[Servitor of Xegony](https://www.pqdi.cc/npc/223041)** and Neimon on the back wall. Mez the inner two. Root or offtank the outer two. They stay controlled until he dies, then kill them. Kill Neimon first. Dispel **Caustic Aura**. **Caustic Atmosphere** reaches 188, so it hits the clerics at 115, and the wall does not stop it.
 
 He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, hits for 1150, and has 200k HP.
 
@@ -38,7 +38,7 @@ He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, 
 
 ![Time-Earth-Trial](/assets/img/Time-Earth-Trial.jpg)
 
-Three **a pile of living rubble** are up. They are unmezzable and unrootable. Each death spawns two to four **a rock shaped assassin**, which are mezzable and unrootable. Terlok spawns when the sixth assassin dies, and more assassins can still be up.
+Three **[a pile of living rubble](https://www.pqdi.cc/npc/223030)** are up. They are unmezzable and unrootable. Tank them and kill them. Each death spawns two to four **[a rock shaped assassin](https://www.pqdi.cc/npc/223031)**. Mez the assassins, and kill them. Terlok spawns when the sixth assassin dies, and more assassins can still be up.
 
 He is **Slowable** (25% mitigation). He dual wields, hits for 1155, and has 250k HP.
 
@@ -55,7 +55,7 @@ He is **Slowable** (25% mitigation). He dual wields, hits for 1155, and has 250k
 
 ![Time-Fire-Wave-2](/assets/img/Time-Fire-Wave-2.jpg)
 
-Three **a flame mephit** are up. Each death spawns two **an inferno mephit**, and then Kazrok spawns. Dispel him. More adds come at **75%**, **50%**, and **25%**. Flame mephits are mezzable. Inferno mephits are rootable. **Black Pyre** reaches 188, so it hits the clerics at 115, and the wall does not stop it.
+Three **[a flame mephit](https://www.pqdi.cc/npc/223009)** are up. Each death spawns two **[an inferno mephit](https://www.pqdi.cc/npc/223012)**, and then Kazrok spawns. Mez the flame mephit and root the inferno mephit to split them, then kill them. Kill the small ones before the next big one. Dispel him. More of the same two come at **75%**, **50%**, and **25%**. **Black Pyre** reaches 188, so it hits the clerics at 115, and the wall does not stop it.
 
 He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, hits for 1150, and has 200k HP.
 
@@ -70,7 +70,7 @@ He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, 
 
 ![Time-Water-Trial](/assets/img/Time-Water-Trial.jpg)
 
-Anar is up with two **a triloun of water**. Two **a deepwater triloun** spawn at **90%** and **45%**. The adds are **Slowable**. Anar is not. At **20%** he hits 1300. **Aqueous flux** reaches 188, so it hits the clerics at 115, and the wall does not stop it.
+Anar is up with two **[a triloun gatherer](https://www.pqdi.cc/npc/223035)**. Two **[a deepwater triloun](https://www.pqdi.cc/npc/223033)** spawn at **90%** and two more at **45%**. Kill the adds. A mezzed or rooted one stays that way until he dies, then kill it. The adds are **Slowable**. Anar is not. At **20%** he hits 1300. **Aqueous flux** reaches 188, so it hits the clerics at 115, and the wall does not stop it.
 
 He is **Unslowable**. He AE rampages, flurries, and dual wields, hits for 1150, and has 250k HP.
 
@@ -85,7 +85,7 @@ He is **Unslowable**. He AE rampages, flurries, and dual wields, hits for 1150, 
 
 ![Time-Undead-Wave-1](/assets/img/Time-Undead-Wave-1.jpg) ![Time-Undead-Wave-2](/assets/img/Time-Undead-Wave-2.jpg) ![Time-Undead-Wave-3](/assets/img/Time-Undead-Wave-3.jpg) ![Time-Undead-Wave-4](/assets/img/Time-Undead-Wave-4.jpg)
 
-There are four waves, and the trash is **Slowable**. Waves 1 and 2 are unmezzable and rootable. Wave 3 is mezzable. Wave 4 is two **an undead protector** and Rythor. **Insidious Calamity** reaches 188, so it hits the clerics at 115, and the wall does not stop it.
+There are four waves, and the trash is **Slowable**. Waves 1 and 2 are **[an undead guardian](https://www.pqdi.cc/npc/223019)**, unmezzable and rootable. Root them and kill them. Wave 3 is mezzable. Mez them, then kill them. Wave 4 is two **[an undead protector](https://www.pqdi.cc/npc/223028)** and Rythor. Kill the protectors with him. **Insidious Calamity** reaches 188, so it hits the clerics at 115, and the wall does not stop it.
 
 He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, hits for 1150, and has 250k HP.
 
@@ -100,9 +100,9 @@ He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, 
 
 There are three branches. Air and Earth go together, Fire and Water go together, and Undead goes alone.
 
-**[Windshapen Warlord of Air](/strategy/windshapen_warlord_of_air)**, **[Earthen Overseer](/strategy/earthen_overseer)**, **[Gutripping War Beast](/strategy/gutripping_war_beast)**, and **[War Shapen Emissary](/strategy/war_shapen_emissary)** each walk three stops. Each stop wakes a pair, and the named does not aggro until the last stop. Kill each pair. Slow them, and try mez and root. Fight the named at that last stop.
+**[Windshapen Warlord of Air](/strategy/windshapen_warlord_of_air)**, **[Earthen Overseer](/strategy/earthen_overseer)**, **[Gutripping War Beast](/strategy/gutripping_war_beast)**, and **[War Shapen Emissary](/strategy/war_shapen_emissary)** each walk three stops. Each stop wakes a pair, and the named does not aggro until the last stop. Kill each pair. Slow them. Mez or root only to split them. Fight the named at that last stop.
 
-**[Windshapen Warlord of Air](/strategy/windshapen_warlord_of_air)** is **Slowable** (75% mitigation). He dual wields, hits for 1286, and has 200k HP.
+**[Windshapen Warlord of Air](/strategy/windshapen_warlord_of_air)** is **Slowable** (75% mitigation). He dual wields, hits for 1286, and has 200k HP. His stops wake, in order, **[Champion of Korascian](https://www.pqdi.cc/npc/223053)**, **[An Unholy Rock Fiend](https://www.pqdi.cc/npc/223045)**, and **[An Elemental Stonefist](https://www.pqdi.cc/npc/223049)**.
 
 <div class="copy-text-container"><pre class="copy-text-content" id="copy-box-windshapen">&lt;Windshapen Warlord of Air&gt; - CH Chain: 4sec, 6sec slowed, Hits 1286, Dual Wield, Slowable (75% mit), Three stops, Kill the pairs, 200k HP</pre><button class="copy-button" onclick="copyText('copy-box-windshapen')">Copy to Clipboard</button></div>
 
@@ -111,7 +111,7 @@ There are three branches. Air and Earth go together, Fire and Water go together,
 </a>
 
 
-**[Earthen Overseer](/strategy/earthen_overseer)** is **Slowable** (75% mitigation) and mezzable. He dual wields, hits for 1462, and has 200k HP.
+**[Earthen Overseer](/strategy/earthen_overseer)** is **Slowable** (75% mitigation) and mezzable. He dual wields, hits for 1462, and has 200k HP. His stops wake, in order, **[An Elemental Stonefist](https://www.pqdi.cc/npc/223047)**, **[An Unholy Rock Fiend](https://www.pqdi.cc/npc/223045)**, and **[Champion of Korascian](https://www.pqdi.cc/npc/223051)**.
 
 <div class="copy-text-container"><pre class="copy-text-content" id="copy-box-earthen-overseer">&lt;Earthen Overseer&gt; - CH Chain: 4sec, 6sec slowed, Hits 1462, Dual Wield, Slowable (75% mit), Mezzable, Three stops, Kill the pairs, 200k HP</pre><button class="copy-button" onclick="copyText('copy-box-earthen-overseer')">Copy to Clipboard</button></div>
 
@@ -120,7 +120,7 @@ There are three branches. Air and Earth go together, Fire and Water go together,
 </a>
 
 
-**[Gutripping War Beast](/strategy/gutripping_war_beast)** is **Slowable** (75% mitigation) and mezzable. He dual wields, hits for 1462, and has 200k HP.
+**[Gutripping War Beast](/strategy/gutripping_war_beast)** is **Slowable** (75% mitigation) and mezzable. He dual wields, hits for 1462, and has 200k HP. His stops wake, in order, **[A Fire Etched Doombringer](https://www.pqdi.cc/npc/223070)**, **[A Smoldering Elemental](https://www.pqdi.cc/npc/223066)**, and **[A Ferocious Warboar](https://www.pqdi.cc/npc/223064)**.
 
 <div class="copy-text-container"><pre class="copy-text-content" id="copy-box-gutripping">&lt;Gutripping War Beast&gt; - CH Chain: 4sec, 6sec slowed, Hits 1462, Dual Wield, Slowable (75% mit), Mezzable, Three stops, Kill the pairs, 200k HP</pre><button class="copy-button" onclick="copyText('copy-box-gutripping')">Copy to Clipboard</button></div>
 
@@ -129,7 +129,7 @@ There are three branches. Air and Earth go together, Fire and Water go together,
 </a>
 
 
-**[War Shapen Emissary](/strategy/war_shapen_emissary)** is **Slowable** (75% mitigation). He dual wields, hits for 1286, and has 200k HP.
+**[War Shapen Emissary](/strategy/war_shapen_emissary)** is **Slowable** (75% mitigation). He dual wields, hits for 1286, and has 200k HP. His stops wake, in order, **[A Crustacean Champion](https://www.pqdi.cc/npc/223060)**, **[A Watercrafted Hunter](https://www.pqdi.cc/npc/223068)**, and **[A Deepwater Assassin](https://www.pqdi.cc/npc/223062)**.
 
 <div class="copy-text-container"><pre class="copy-text-content" id="copy-box-war-shapen">&lt;War Shapen Emissary&gt; - CH Chain: 4sec, 6sec slowed, Hits 1286, Dual Wield, Slowable (75% mit), Three stops, Kill the pairs, 200k HP</pre><button class="copy-button" onclick="copyText('copy-box-war-shapen')">Copy to Clipboard</button></div>
 
@@ -138,7 +138,7 @@ There are three branches. Air and Earth go together, Fire and Water go together,
 </a>
 
 
-Undead starts with two guardians. When both die, two more spawn. When both of those die, four skeletons and a wizard spawn. When those five die, **[Ralthos Enrok](/strategy/ralthos_enrok)** spawns. Slow the adds, and try mez and root. Two **summoned guardians** spawn at **75%** and two more at **25%**. If he dies early, the missing pair still spawns. **Unholy Aura** reaches 188, so it hits the clerics at 115, and the wall does not stop it.
+Undead starts with two **[an undead guardian](https://www.pqdi.cc/npc/223055)**. When both die, two more spawn. When both of those die, four **[skeletons](https://www.pqdi.cc/npc/223058)** and a **[wizard](https://www.pqdi.cc/npc/223057)** spawn. Kill them. Mez and root only split them. When those five die, **[Ralthos Enrok](/strategy/ralthos_enrok)** spawns. Two **[a summoned guardian](https://www.pqdi.cc/npc/223059)** spawn at **75%** and two more at **25%**. Kill them. If he dies early, the missing pair still spawns. **Unholy Aura** reaches 188, so it hits the clerics at 115, and the wall does not stop it.
 
 **[Ralthos Enrok](/strategy/ralthos_enrok)** is **Unslowable**. He flurries and dual wields, hits for 1150, and has 250k HP.
 
@@ -195,7 +195,7 @@ Tallon is **Unslowable**. He rampages and dual wields, hits for 3040, and has 1.
 </a>
 
 
-Vallon is **Unslowable**. He rampages and dual wields, hits for 3000, and has 1.4M HP. **Tactical Strike** feigns him and stuns for 30 seconds every 24 seconds. Use more than one tank and spam heals. The CH chain will not hold through the FD. Two fakes spawn at **50%**. Root or kite them inside the room, kill Vallon, then the fakes. He uses the same leash: if his X drops below 250, he ports home. **Vallon's Precision** reaches 94. Clerics at 115, behind the tank, are outside it, and the wall does not stop it.
+Vallon is **Unslowable**. He rampages and dual wields, hits for 3000, and has 1.4M HP. **Tactical Strike** feigns him and stuns for 30 seconds every 24 seconds. Use more than one tank and spam heals. The CH chain will not hold through the FD. Two **[fakes](https://www.pqdi.cc/npc/223144)** spawn at **50%**. Root or kite them inside the room and leave them until he dies, then kill them. He uses the same leash: if his X drops below 250, he ports home. **Vallon's Precision** reaches 94. Clerics at 115, behind the tank, are outside it, and the wall does not stop it.
 
 <div class="copy-text-container"><pre class="copy-text-content" id="copy-box-vallon">&lt;Vallon Zek&gt; - CH Chain: 1sec, Hits 3000, Rampage, Dual Wield, Unslowable, Multi tank, Clones at 50%, Kill Vallon then fakes, Stay in the room, Precision 94, Casts: Vallon's Precision (PBAE 94, 100/tick + AC -59 + 40% agro, Unresistable, 35s recast), Tactical Strike (Single, FD + 30s stun, Unresistable, 24s recast), 1.4M HP</pre><button class="copy-button" onclick="copyText('copy-box-vallon')">Copy to Clipboard</button></div>
 
@@ -204,7 +204,7 @@ Vallon is **Unslowable**. He rampages and dual wields, hits for 3000, and has 1.
 </a>
 
 
-Saryrn is **Unslowable**. She rampages and dual wields, hits for 1853, and has 1.4M HP. Kill her on her spawn. Four adds spawn at **95%**, **50%**, and **10%**. Offtank the north pair and mez the south pair. **Horrifying affliction** reaches 500, so it hits the clerics at 115, and the wall does not stop it. **Torrential Torment** reaches 125, so stand straight back from the tank. Cure disease on **Torrent of Agony**. Cure curse on **Torrential Torment**. If she moves more than 140 east or north of her spawn, she ports home, wipes hate, and dispels herself.
+Saryrn is **Unslowable**. She rampages and dual wields, hits for 1853, and has 1.4M HP. Kill her on her spawn. Four adds spawn at **95%**, **50%**, and **10%**. Offtank and kill the north **[Mouth of Insanity](https://www.pqdi.cc/npc/223136)** or **[Tormentor](https://www.pqdi.cc/npc/223139)**. Mez the south **[Mouth of Dementia](https://www.pqdi.cc/npc/223137)** or **[Twisted Tormentor](https://www.pqdi.cc/npc/223138)**, then kill them with that wave. At **10%**, one of each. **Horrifying affliction** reaches 500, so it hits the clerics at 115, and the wall does not stop it. **Torrential Torment** reaches 125, so stand straight back from the tank. Cure disease on **Torrent of Agony**. Cure curse on **Torrential Torment**. If she moves more than 140 east or north of her spawn, she ports home, wipes hate, and dispels herself.
 
 <div class="copy-text-container"><pre class="copy-text-content" id="copy-box-saryrn">&lt;Saryrn&gt; - CH Chain: 2sec, Hits 1853, Rampage, Dual Wield, Unslowable, Adds at 95/50/10, South mez, North offtank, Kill on spawn, Clerics at 115, Casts: Torrent of Agony (Single, 1500 DD + 60% agro + 40% slow, Poison -300, 20 disease, 24s recast), Horrifying affliction (PBAE 500, 50% spell damage + 500 mana + 175/tick mana, Disease -300, 30s recast), Torrential Torment (PBAE 125, 45 mana/tick, Poison -450, 9 curse, 5 min recast), 1.4M HP</pre><button class="copy-button" onclick="copyText('copy-box-saryrn')">Copy to Clipboard</button></div>
 
@@ -213,7 +213,7 @@ Saryrn is **Unslowable**. She rampages and dual wields, hits for 1853, and has 1
 </a>
 
 
-Terris Thule is **Unslowable**. She rampages and dual wields, hits for 1801, and has 1.1M HP. Kill her on her spawn, and stay full size. Four adds spawn at **90%**, **50%**, and **10%**. Offtank the north pair and mez the south pair. **Quivering Nightmares** and **Phantasmal Torment** reach 500. **Insipid Dreams** reaches 250. All three reach the clerics healing at 115, and the wall does not stop them. Dispel **Phantasmal Torment**. If she moves more than 130 east or south of her spawn, she ports home, wipes hate, and dispels herself.
+Terris Thule is **Unslowable**. She rampages and dual wields, hits for 1801, and has 1.1M HP. Kill her on her spawn, and stay full size. Four adds spawn at **90%**, **50%**, and **10%**. Kill the north **[Summoned Guardian of Terris](https://www.pqdi.cc/npc/223141)** at 90% and **[Summoned Knight of Terris](https://www.pqdi.cc/npc/223142)** at 50% as they spawn. Mez the south **[Phantasm of Terris](https://www.pqdi.cc/npc/223140)** and **[Nightmare Knight of Terris](https://www.pqdi.cc/npc/223143)** and leave them until she dies. At **10%**, one of each, same sides. **Quivering Nightmares** and **Phantasmal Torment** reach 500. **Insipid Dreams** reaches 250. All three reach the clerics healing at 115, and the wall does not stop them. Dispel **Phantasmal Torment**. If she moves more than 130 east or south of her spawn, she ports home, wipes hate, and dispels herself.
 
 <div class="copy-text-container"><pre class="copy-text-content" id="copy-box-terris">&lt;Terris Thule&gt; - CH Chain: 2sec, Hits 1801, Rampage, Dual Wield, Unslowable, Adds at 90/50/10, North offtank, South mez, Kill on spawn, Dispel mana drain, Clerics at 115, Casts: Quivering Nightmares (PBAE 500, 25% spell/bash hate + -200 stats, Magic -400, 24s recast), Phantasmal Torment (PBAE 500, 200/tick + 150 mana/tick, Magic -300, 30s recast), Insipid Dreams (PBAE 250, 1200 DD + 4s stun, Fire -450, 60s recast), 1.1M HP</pre><button class="copy-button" onclick="copyText('copy-box-terris')">Copy to Clipboard</button></div>
 
@@ -248,7 +248,7 @@ Bertoxxulous is **Unslowable**. He rampages and dual wields, hits for 1600, and 
 </a>
 
 
-Rallos Zek is **Unslowable**. He rampages and dual wields, hits for 2200 on a 9 delay, and has 1.7M HP. Kill him in the room. More than 100 from his spawn ports him home. Adds spawn at **91%** (4), **76%** (4), **51%** (4), and **26%** (6). He gains AE rampage at **76%**. At **51%** he flurries and the single rampage turns off. Dispel **Blind Rage**. **Rage of Zek** reaches 250, so it hits the clerics at 115, and the wall does not stop it. Keep defensive on the tank.
+Rallos Zek is **Unslowable**. He rampages and dual wields, hits for 2200 on a 9 delay, and has 1.7M HP. Kill him in the room. More than 100 from his spawn ports him home. **[Summoned boar](https://www.pqdi.cc/npc/223155)** and **[summoned minion](https://www.pqdi.cc/npc/223154)** adds spawn at **91%** (4), **76%** (4), **51%** (4), and **26%** (6). Kill them as they spawn. He gains AE rampage at **76%**. At **51%** he flurries and the single rampage turns off. Dispel **Blind Rage**. **Rage of Zek** reaches 250, so it hits the clerics at 115, and the wall does not stop it. Keep defensive on the tank.
 
 <div class="copy-text-container"><pre class="copy-text-content" id="copy-box-rallos">&lt;Rallos Zek&gt; - CH Chain: 1sec, Hits 2200, Rampage, Dual Wield, Unslowable, AE rampage at 76%, Flurry at 51%, Adds at 91/76/51/26, Kill in the room, Dispel Blind Rage, Clerics at 115, Casts: Rage of Zek (PBAE 250, 400/tick + 50 mana/tick, Fire -100, 9 curse, 35s recast), Vindictive Strike (Single, 3500 DD + 20s stun, Magic -200, 3 min recast), Blind Rage (Self, 65% haste + ATK 250, Unresistable, 7 min recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box-rallos')">Copy to Clipboard</button></div>
 
@@ -257,7 +257,7 @@ Rallos Zek is **Unslowable**. He rampages and dual wields, hits for 2200 on a 9 
 </a>
 
 
-Innoruuk is **Unslowable**. He rampages and dual wields, hits for 2106, and has 1.7M HP. Kill him in the room. More than 130 from his spawn ports him home. At **81%** he spawns two guardians and one hatebringer. At **21%** he spawns two guardians and two hatebringers. Dispel **Barrier of Hatred**. **Seething Hatred** reaches 125. Stand straight back from the tank at 115. The wall does not stop the spell. Heals go through the wall, and they still have to land inside 115. Put a knight with fear immunity on the tank.
+Innoruuk is **Unslowable**. He rampages and dual wields, hits for 2106, and has 1.7M HP. Kill him in the room. More than 130 from his spawn ports him home. At **81%** he spawns two **[guardian of the dark prince](https://www.pqdi.cc/npc/223156)** and one **[hatebringer](https://www.pqdi.cc/npc/223157)**. At **21%** he spawns two guardians and two hatebringers. Kill them as they spawn. Root only holds one until the offtank has it. Dispel **Barrier of Hatred**. **Seething Hatred** reaches 125. Stand straight back from the tank at 115. The wall does not stop the spell. Heals go through the wall, and they still have to land inside 115. Put a knight with fear immunity on the tank.
 
 <div class="copy-text-container"><pre class="copy-text-content" id="copy-box-innoruuk">&lt;Innoruuk&gt; - CH Chain: 1sec, Hits 2106, Rampage, Dual Wield, Unslowable, Adds at 81/21, Kill in the room, Dispel Barrier, Clerics at 115, Casts: Seething Hatred (PBAE 125, 550/tick + 75% agro + fear, Fire -200, 4 min recast), Barrier of Hatred (Self, 225 DS + 1800 absorb, 7 min recast), 1.7M HP</pre><button class="copy-button" onclick="copyText('copy-box-innoruuk')">Copy to Clipboard</button></div>
 
@@ -270,7 +270,7 @@ Innoruuk is **Unslowable**. He rampages and dual wields, hits for 2106, and has 
 
 He is **Slowable** (25% mitigation). He AE rampages and dual wields, hits for 3800 on a 38 delay, and has 1.7M HP.
 
-His breaths reach 532, so they hit the clerics at 115, and the wall does not stop them. Rangers stand with the raid. A ranger between 400 and 500 is outside heal range, and a vortex lands on a ranger standing there. Every 25 seconds, two vortices spawn on him, one lands on a random player within 600, and one lands on a ranger between 400 and 500. Mez **a time vortex**. Cure **Time Warp**.
+His breaths reach 532, so they hit the clerics at 115, and the wall does not stop them. Rangers stand with the raid. A ranger between 400 and 500 is outside heal range, and a vortex lands on a ranger standing there. Every 25 seconds, two vortices spawn on him, one lands on a random player within 600, and one lands on a ranger between 400 and 500. Mez **[a time vortex](https://www.pqdi.cc/npc/223158)** and leave it. They despawn when he drops combat. Cure **Time Warp**.
 
 Around **75%**, **50%**, and **25%**, a head dies. **Balance of the Nameless** strips his debuffs, so slow him again.
 

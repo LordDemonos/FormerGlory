@@ -14,7 +14,7 @@ cover-img: /assets/img/Coirnav.jpg
 
 <div class="info-lockout">
 <div class="info-lockoutitem"><strong>Respawn Time:</strong> 5 days and 18 hours</div>
-<div class="info-lockoutitem"><strong>Fail Retry:</strong> 10 minutes</div>
+<div class="info-lockoutitem"><strong>Fail Retry:</strong> 20 minutes</div>
 <div class="info-lockoutitem"><strong>CH Chain: 2sec, 3sec slowed</strong> </div>
 <div class="info-lockoutitem info-lockout-loot"><a href="/raid-loot#coirnav" title="View raid loot">🔗</a></div>
 </div>
@@ -72,13 +72,21 @@ cover-img: /assets/img/Coirnav.jpg
 <div class="ability-cell">NO LOITERING</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Coirnav the Avatar of Water&gt; - CH Chain: 2sec, 3sec slowed, Hits 1653, AE Rampage, Dual Wield, Slowable (95% mit), Always Calls for Help, Melee max range, Casts: Curse of the Triumvirate (PBAE, 2000 DD + dispel + ATK -500, Cold -700, 18 curse, 30s recast), 3M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Coirnav the Avatar of Water&gt; - CH Chain: 2sec, 3sec slowed, Hits 1653, AE Rampage, Dual Wield, Slowable (95% mit), Always Calls for Help, 15 min, Root early nameds, Kill 75 fiends then the three nameds, Resets to 250k, Lings every 49s, Melee max range, Clerics at 115, Casts: Curse of the Triumvirate (PBAE, 2000 DD + dispel + ATK -500, Cold -700, 18 curse, 30s recast), 3M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Kill **[Guardian of Coirnav](/strategy/guardian_of_coirnav)** in [Plane of Water](/strategy/plane_of_water) to start. 14 minutes. Root the wave nameds off the raid. AE the adds. Kill the nameds when they respawn at Coirnav. Then burn **Coirnav the Avatar of Water**. If the event fails at any phase, Guardian of Coirnav is available again in **10 minutes**.
+<a href="/assets/img/Water-Map-Coirnav.svg" target="_blank">
+  <img src="/assets/img/Water-Map-Coirnav.svg" alt="Coirnav positions"/>
+</a>
 
-He is **Slowable** (95% mit). AE Rampage. Dual Wield. Hits 1653. Attack delay 15. 3M HP. Run speed 0. He **Always Calls for Help**. Assist 100. Melee stay max range.
+Kill **[Guardian of Coirnav](/strategy/guardian_of_coirnav)** in [Plane of Water](/strategy/plane_of_water) to start. The event lasts **15 minutes**. The clock keeps running in combat. If it expires, the raid is banished and Guardian of Coirnav is available again in **20 minutes**.
 
-**Curse of the Triumvirate** is a PBAE (2000 DD + dispel + ATK -500, Cold -700, 18 curse, AoE 100, 30s recast). Cure curse.
+Wave 1 starts with the Guardian. **25** vapor fiends and **[Pwelon of Vapor](/strategy/pwelon_of_vapor)**. Wave 2 comes at **3 minutes**: **25** ice fiends and **[Nrinda of Ice](/strategy/nrinda_of_ice)**. Wave 3 comes at **5 minutes**: **25** water fiends and **[Vamuil of Water](/strategy/vamuil_of_water)**. Later waves come on time even if the earlier wave is still up. Root each named off the raid, to the west. AE the fiends. The raid can set up on the north or the south.
+
+When all **75** fiends are dead, those three nameds despawn and return in front of him. Kill the three that return. He can be damaged once the fiends are dead, and that damage is wiped when the three die. He resets to **250k** HP, loses his buffs, and wipes hate. Burn him then. A wave of lings spawns every **49 seconds**. Offtank them.
+
+He is **Slowable** (95% mit). He AE rampages and dual wields, hits for 1653 on a 15 delay, and has 3M HP until the reset. Run speed 0. He **Always Calls for Help**. Assist 100. Melee stay max range.
+
+**Curse of the Triumvirate** is a PBAE (2000 DD + dispel + ATK -500, Cold -700, 18 curse, 30s recast). It reaches 125, so it hits the clerics at 115, and the wall does not stop it. Cure curse.
 
 Hail **Essence of Water**. It only answers the killer's raid or group, lasts 20 minutes, and can give up to 72 flags. He always drops **Sphere of Coalesced Water**.
 

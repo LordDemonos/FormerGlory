@@ -87,5 +87,5 @@ If his X drops below 250, he ports home, wipes hate, and dispels himself. Kill h
 
 **Vallon's Precision** is a PBAE (100/tick + AC -59 + 40% agro, Unresistable, 35s recast). It reaches 94. Clerics at 115, behind the tank, are outside it, and the wall does not stop it. DPS watch aggro.
 
-At **50%**, two Vallon fakes spawn and run to him. Root or kite them inside the room. Do not pull them west of the door. They port home on the same line. Kill Vallon, then the fakes.
+At **50%**, two **[fakes](https://www.pqdi.cc/npc/223144)** spawn and run to him. Root or kite them inside the room and leave them until he dies, then kill them. Do not pull them west of the door. They port home on the same line.
 

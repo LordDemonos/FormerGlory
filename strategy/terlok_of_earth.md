@@ -73,7 +73,7 @@ cover-img: /assets/img/strategy.webp
 
 Earth trial in [Plane of Time](/strategy/plane_of_time). Eighteen people, and one hour for all five trials.
 
-Three **a pile of living rubble** are up. They are unmezzable and unrootable, so tank them. Each death spawns two to four **a rock shaped assassin**. The assassins are mezzable and unrootable, so mez them.
+Three **[a pile of living rubble](https://www.pqdi.cc/npc/223030)** are up. They are unmezzable and unrootable, so tank them and kill them. Each death spawns two to four **[a rock shaped assassin](https://www.pqdi.cc/npc/223031)**. The assassins are mezzable and unrootable. Mez them, and kill them.
 
 **Terlok of Earth** spawns when the sixth assassin dies. More assassins can still be up. Kill him, then finish the rest.
 

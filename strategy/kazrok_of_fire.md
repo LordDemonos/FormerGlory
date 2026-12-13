@@ -81,9 +81,9 @@ cover-img: /assets/img/strategy.webp
 
 Fire trial in [Plane of Time](/strategy/plane_of_time). Eighteen people, and one hour for all five trials.
 
-Wave 1 is three **a flame mephit**. Each death spawns two **an inferno mephit**. Kill the small ones before the next big one.
+Wave 1 is three **[a flame mephit](https://www.pqdi.cc/npc/223009)**. Each death spawns two **[an inferno mephit](https://www.pqdi.cc/npc/223012)**. Mez the flame mephit and root the inferno mephit to split them. Kill both. Kill the small ones before the next big one.
 
-Wave 2 is **Kazrok of Fire**. Dispel him and slow him. More adds come at **75%**, **50%**, and **25%**. **a flame mephit** is mezzable. **an inferno mephit** is rootable.
+Wave 2 is **Kazrok of Fire**. Dispel him and slow him. More of the same two spawn at **75%**, **50%**, and **25%**. Mez the flame mephit and root the inferno mephit to split them, then kill them.
 
 He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, hits for 1150 on a 16 delay, and has 200k HP.
 

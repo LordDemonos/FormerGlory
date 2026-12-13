@@ -83,7 +83,7 @@ Phase 5 in [Plane of Time](/strategy/plane_of_time). Clear his room. He stays in
 
 He is **Unslowable**. He rampages and dual wields, hits for 2200 on a 9 delay, and has 1.7M HP.
 
-Adds spawn at **91%** (4), **76%** (4), **51%** (4), and **26%** (6). Each one is a summoned boar or a summoned minion. He roars when they spawn. Kill them as they spawn. At **76%** he gains AE rampage. At **51%** he flurries and the single rampage turns off. AE rampage stays.
+Adds spawn at **91%** (4), **76%** (4), **51%** (4), and **26%** (6). Each one is a **[summoned boar](https://www.pqdi.cc/npc/223155)** or a **[summoned minion](https://www.pqdi.cc/npc/223154)**. He roars when they spawn. Kill them as they spawn. At **76%** he gains AE rampage. At **51%** he flurries and the single rampage turns off. AE rampage stays.
 
 **Rage of Zek** is a PBAE (400/tick + 50 mana/tick, Fire -100, 9 curse, 35s recast). It reaches 250, so it hits the clerics at 115, and the wall does not stop it. Cure curse.
 

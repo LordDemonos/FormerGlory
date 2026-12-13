@@ -68,7 +68,7 @@ cover-img: /assets/img/strategy.webp
   <img src="/assets/img/Time-Map-Gutripping.svg" alt="Gutripping War Beast positions"/>
 </a>
 
-Phase 2 in [Plane of Time](/strategy/plane_of_time). Fire and Water share a branch. He walks three stops, and each stop wakes a pair. He does not aggro until the last stop. Kill each pair. Slow them, and try mez and root. Fight him at that last stop.
+Phase 2 in [Plane of Time](/strategy/plane_of_time). Fire and Water share a branch. He walks three stops, and each stop wakes a pair. He does not aggro until the last stop. The stops wake, in order, **[A Fire Etched Doombringer](https://www.pqdi.cc/npc/223070)**, **[A Smoldering Elemental](https://www.pqdi.cc/npc/223066)**, and **[A Ferocious Warboar](https://www.pqdi.cc/npc/223064)**. Kill each pair. Slow them. Mez or root only to split them. Fight him at that last stop.
 
 He is **Slowable** (75% mitigation) and mezzable. He dual wields, hits for 1462 on a 14 delay, assists at 50, and has 200k HP.
 

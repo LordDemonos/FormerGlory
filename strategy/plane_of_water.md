@@ -11,11 +11,11 @@ Zone in from Plane of Tranquility.
   <img src="/assets/img/Coirnav-Map.jpg" alt="Coirnav-Map"/>
 </a>
 
-Kill **[Guardian of Coirnav](/strategy/guardian_of_coirnav)** to start. 14 minutes. Root the wave nameds off the raid. AE the adds. Kill the nameds when they respawn at Coirnav. Kill **[Coirnav the Avatar of Water](/strategy/coirnav)**. Hail **Essence of Water**. He always drops **Sphere of Coalesced Water**. Combine it with the other three elemental essences in an **Odylic Vial** for Plane of Time.
+Kill **[Guardian of Coirnav](/strategy/guardian_of_coirnav)** to start. The event lasts **15 minutes**. The clock keeps running in combat. Root the wave nameds west of the raid. AE the fiends. When all **75** are dead, the three nameds return at Coirnav. Kill those three, then burn **[Coirnav the Avatar of Water](/strategy/coirnav)**. Hail **Essence of Water**. He always drops **Sphere of Coalesced Water**. Combine it with the other three elemental essences in an **Odylic Vial** for Plane of Time.
 
-If the timer expires, the raid ports to Plane of Knowledge.
+If the timer expires, the raid is banished.
 
-If Coirnav dies, respawn and loot lockout are **5 days and 18 hours**. If the event fails at any phase, Guardian of Coirnav is available again in **10 minutes**. Trash respawns in **25 minutes 30 seconds**.
+If Coirnav dies, respawn and loot lockout are **5 days and 18 hours**. If the event fails at any phase, Guardian of Coirnav is available again in **20 minutes**. Trash respawns in **25 minutes 30 seconds**.
 
 ## [Guardian of Coirnav](/strategy/guardian_of_coirnav)
 
@@ -29,7 +29,7 @@ He is **Slowable**. Flurry. Dual Wield. Hits 1350. 100k HP.
 
 ## Waves
 
-Three waves. Each named comes with 20 to 25 adds. Root the named off the raid. Debuff him. Do not put him into summon. Pull the adds. Aggro 1. AE them. Adds are mezzable. **Slowable** (25% mit).
+Three waves. Each named comes with **25** fiends. Wave 2 comes at **3 minutes** and wave 3 at **5 minutes**, even if the earlier wave is still up. Root the named off the raid, to the west. Debuff him. Do not put him into summon. Pull the adds. Aggro 1. AE them. Adds are mezzable. **Slowable** (25% mit).
 
 **Wave 1 — [Pwelon of Vapor](/strategy/pwelon_of_vapor)** and **a triloun vaporfiend** (7.4k, hits 457). He is **Slowable** (50% mit). Rampage. Dual Wield. Hits 1373. 2M HP. Root him off the raid.
 
@@ -49,17 +49,21 @@ Three waves. Each named comes with 20 to 25 adds. Root the named off the raid. D
 
 <div class="copy-text-container"><pre class="copy-text-content" id="copy-box-vamuil">&lt;Vamuil of Water&gt; - CH Chain: 4sec, 6sec slowed, Hits 1264, Rampage, Dual Wield, Slowable (90% mit), Corpse Camper, Root off raid, 2M HP</pre><button class="copy-button" onclick="copyText('copy-box-vamuil')">Copy to Clipboard</button></div>
 
-After the three add waves are dead, the three named respawn at Coirnav. Pull them out and kill them.
+When all **75** fiends are dead, the three nameds despawn and return in front of him. Kill the three that return. Damage on him before they die is wiped.
 
 ## Coirnav the Avatar of Water
 
-Once the nameds are dead, **[Coirnav the Avatar of Water](/strategy/coirnav)** becomes targetable. More adds spawn. Offtank the adds. Burn him.
+He resets to **250k** HP, loses his buffs, and wipes hate when the three die. Burn him then. A wave of lings spawns every **49 seconds**. Offtank them.
 
-He is **Slowable** (95% mit). AE Rampage. Dual Wield. Hits 1653. Attack delay 15. 3M HP. Run speed 0. He **Always Calls for Help**. Assist 100. Melee stay max range.
+He is **Slowable** (95% mit). He AE rampages and dual wields, hits for 1653 on a 15 delay, and has 3M HP until the reset. Run speed 0. He **Always Calls for Help**. Assist 100. Melee stay max range.
 
-**Curse of the Triumvirate** is a PBAE (2000 DD + dispel + ATK -500, Cold -700, 18 curse, AoE 100, 30s recast). Cure curse.
+**Curse of the Triumvirate** is a PBAE (2000 DD + dispel + ATK -500, Cold -700, 18 curse, 30s recast). It reaches 125, so it hits the clerics at 115, and the wall does not stop it. Cure curse.
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box-coirnav">&lt;Coirnav the Avatar of Water&gt; - CH Chain: 2sec, 3sec slowed, Hits 1653, AE Rampage, Dual Wield, Slowable (95% mit), Always Calls for Help, Melee max range, Casts: Curse of the Triumvirate (PBAE, 2000 DD + dispel + ATK -500, Cold -700, 18 curse, 30s recast), 3M HP</pre><button class="copy-button" onclick="copyText('copy-box-coirnav')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box-coirnav">&lt;Coirnav the Avatar of Water&gt; - CH Chain: 2sec, 3sec slowed, Hits 1653, AE Rampage, Dual Wield, Slowable (95% mit), Always Calls for Help, 15 min, Root early nameds, Kill 75 fiends then the three nameds, Resets to 250k, Lings every 49s, Melee max range, Clerics at 115, Casts: Curse of the Triumvirate (PBAE, 2000 DD + dispel + ATK -500, Cold -700, 18 curse, 30s recast), 3M HP</pre><button class="copy-button" onclick="copyText('copy-box-coirnav')">Copy to Clipboard</button></div>
+
+<a href="/assets/img/Water-Map-Coirnav.svg" target="_blank">
+  <img src="/assets/img/Water-Map-Coirnav.svg" alt="Coirnav positions"/>
+</a>
 
 Hail **Essence of Water**. It only answers the killer's raid or group, lasts 20 minutes, and can give up to 72 flags. Loot **Sphere of Coalesced Water**.
 

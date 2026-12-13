@@ -81,9 +81,9 @@ cover-img: /assets/img/strategy.webp
 
 Air trial in [Plane of Time](/strategy/plane_of_time). Eighteen people, and one hour for all five trials.
 
-Wave 1 is four **An Air Phoenix Noble**. Root them, mez them, or leave them if neither lands. It changes each run.
+Wave 1 is four **[An Air Phoenix Noble](https://www.pqdi.cc/npc/223038)**. Root them or mez them and leave them until he dies, then kill them. If neither lands, leave them. It changes each run.
 
-Wave 2 puts four **Servitor of Xegony** and **Neimon of Air** on the back wall. Mez the inner two. Root or offtank the outer two. Kill Neimon first, then the rooted birds, then the mezzed birds.
+Wave 2 puts four **[Servitor of Xegony](https://www.pqdi.cc/npc/223041)** and **Neimon of Air** on the back wall. Mez the inner two. Root or offtank the outer two. They stay controlled until he dies. Kill him first, then the rooted birds, then the mezzed birds.
 
 He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, hits for 1150 on a 17 delay, and has 200k HP.
 

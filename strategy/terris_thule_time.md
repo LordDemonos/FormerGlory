@@ -88,13 +88,13 @@ Stay full size. The room has water.
 
 If she moves more than 130 east or south of her spawn, she ports home, wipes hate, and dispels herself.
 
-Four adds spawn at **90%**, **50%**, and **10%**. Offtank the north pair. The south pair is mezzable. Kill the north pair as they spawn, and mez the south pair. Adds that get more than 200 from her spawn port home and run back to her.
+Four adds spawn at **90%**, **50%**, and **10%**. Kill the north pair as it spawns. Mez the south pair and leave them until she dies. Adds that get more than 200 from her spawn port home and run back to her.
 
-At **90%**, two **Summoned Guardian of Terris** spawn on the north and two **Phantasm of Terris** spawn on the south.
+At **90%**, two **[Summoned Guardian of Terris](https://www.pqdi.cc/npc/223141)** spawn on the north and two **[Phantasm of Terris](https://www.pqdi.cc/npc/223140)** spawn on the south.
 
-At **50%**, two **Summoned Knight of Terris** spawn on the north and two **Nightmare Knight of Terris** spawn on the south.
+At **50%**, two **[Summoned Knight of Terris](https://www.pqdi.cc/npc/223142)** spawn on the north and two **[Nightmare Knight of Terris](https://www.pqdi.cc/npc/223143)** spawn on the south.
 
-At **10%**, one of each spawns.
+At **10%**, one of each spawns. Kill the north one. Leave the south one mezzed until she dies.
 
 **Quivering Nightmares** is a PBAE (25% spell/bash hate + STR/AGI/STA/INT/WIS -200, Magic -400, 24s recast). Watch spell aggro.
 

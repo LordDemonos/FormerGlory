@@ -71,14 +71,18 @@ cover-img: /assets/img/Fennin-Ro.jpg
 <div class="ability-cell">Reverse Slow</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Fennin Ro the Tyrant of Fire&gt; - CH Chain: 2sec, Hits 1962, AE Rampage, Dual Wield, Reverse Slow, Tank corner of steps, Keep off idle elites, Melee max range, Casts: Cataclysm of Ro (PBAE, 3000 DD + 100 HP/tick + 100 mana/tick, Fire -700, 18 curse, 60s recast), 1M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Fennin Ro the Tyrant of Fire&gt; - CH Chain: 2sec, Hits 1962, AE Rampage, Dual Wield, Reverse Slow, Tank corner of steps, Keep off idle elites, Clock does not pause, Melee max range, Clerics at 115, Casts: Cataclysm of Ro (PBAE, 3000 DD + 100 HP/tick + 100 mana/tick, Fire -700, 18 curse, 60s recast), 1M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
 
-Kill [Guardian of Doomfire](/strategy/guardian_of_doomfire) in [Plane of Fire](/strategy/plane_of_fire) to start the event. Clear the trash packs, then the four lords, then pull the four castle nameds out of the castle. The fourth castle death spawns Fennin on his throne. The event clock pauses while participating NPCs are in combat. When Fennin spawns, the event gets **2** more hours, once per attempt. If the event fails, Guardian of Doomfire returns in **18 hours**.
+<a href="/assets/img/Fire-Map-Fennin.svg" target="_blank">
+  <img src="/assets/img/Fire-Map-Fennin.svg" alt="Fennin Ro positions"/>
+</a>
 
-Tank him in the outside corner of the steps. Keep him off idle **elite guardian of Ro**. Melee stay max range. Clerics stay max range.
+Kill [Guardian of Doomfire](/strategy/guardian_of_doomfire) in [Plane of Fire](/strategy/plane_of_fire) to start the event. The event runs **4 hours and 51 minutes**. The clock keeps running in combat, including after he spawns. Clear the trash packs, then the four lords, then pull the four castle nameds out of the castle. The fourth castle death spawns Fennin on his throne, and the elite guardians come up on the bridge. If the event fails, Guardian of Doomfire returns in **18 hours**.
 
-He is **Reverse Slow**. Do not slow him. AE Rampage. Dual Wield. Enrage. Hits 1962. Attack delay 16. 1M HP.
+Tank him in the outside corner of the south steps. Keep him off the **elite guardian of Ro** on the bridge. Melee stay max range. Clerics at 115.
 
-**Cataclysm of Ro** is a PBAE (3000 DD + 100 HP/tick + 100 mana/tick, Fire -700, 18 curse, AoE 100, 60s recast). Cure curse.
+He is **Reverse Slow**. Do not slow him. He AE rampages and dual wields, hits for 1962 on a 16 delay, and has 1M HP.
+
+**Cataclysm of Ro** is a PBAE (3000 DD + 100 HP/tick + 100 mana/tick, Fire -700, 18 curse, 60s recast). It reaches 125, so it hits the clerics at 115, and the wall does not stop it. Cure curse.
 
 Hail the Planar Projection. He always drops **Globe of Dancing Flame**.

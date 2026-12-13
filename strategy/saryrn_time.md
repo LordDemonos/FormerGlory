@@ -86,13 +86,13 @@ She is **Unslowable**. She rampages and dual wields, hits for 1853 on a 12 delay
 
 If she moves more than 140 east or north of her spawn, she ports home, wipes hate, and dispels herself.
 
-Four adds spawn at **95%**, **50%**, and **10%**. Offtank the north pair. The south pair is mezzable. Kill each wave as it spawns. Adds that get more than 200 from her spawn port home and run back to her.
+Four adds spawn at **95%**, **50%**, and **10%**. Offtank and kill the north pair. Mez the south pair, then kill them with that wave. They do not stay up. Adds that get more than 200 from her spawn port home and run back to her.
 
-At **95%**, two **Mouth of Insanity** spawn to the north and two **Mouth of Dementia** spawn to the south.
+At **95%**, two **[Mouth of Insanity](https://www.pqdi.cc/npc/223136)** spawn to the north and two **[Mouth of Dementia](https://www.pqdi.cc/npc/223137)** spawn to the south.
 
-At **50%**, two **Tormentor** spawn to the north and two **Twisted Tormentor** spawn to the south.
+At **50%**, two **[Tormentor](https://www.pqdi.cc/npc/223139)** spawn to the north and two **[Twisted Tormentor](https://www.pqdi.cc/npc/223138)** spawn to the south.
 
-At **10%**, one of each spawns.
+At **10%**, one of each spawns. Same call.
 
 **Torrent of Agony** is a single (1500 DD + 60% agro + 40% slow, Poison -300, 20 disease, 24s recast). Cure disease on the tank.
 

@@ -80,13 +80,13 @@ cover-img: /assets/img/strategy.webp
 
 Undead trial in [Plane of Time](/strategy/plane_of_time). Eighteen people, and one hour for all five trials. There are four waves, and the trash is **Slowable**.
 
-Wave 1 is three **an undead guardian**. They are unmezzable and rootable.
+Wave 1 is three **[an undead guardian](https://www.pqdi.cc/npc/223019)**. They are unmezzable and rootable. Root them and kill them.
 
-Wave 2 is four **an undead guardian**. They are unmezzable and rootable.
+Wave 2 is four **an undead guardian**. They are unmezzable and rootable. Root them and kill them.
 
-Wave 3 is four **an undead guardian**. They are mezzable.
+Wave 3 is four **an undead guardian**. They are mezzable. Mez them, then kill them.
 
-Wave 4 is two **an undead protector** and **Rythor of the Undead**.
+Wave 4 is two **[an undead protector](https://www.pqdi.cc/npc/223028)** and **Rythor of the Undead**. Kill the protectors with him.
 
 He is **Slowable** (75% mitigation). He AE rampages, flurries, and dual wields, hits for 1150 on a 17 delay, and has 250k HP.
 

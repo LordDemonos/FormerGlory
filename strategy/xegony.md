@@ -74,7 +74,11 @@ cover-img: /assets/img/Xegony.jpg
 <div class="ability-cell">NO LOITERING</div>
 </div>
 
-<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Xegony the Queen of Air&gt; - CH Chain: 1sec, 2sec slowed, Hits 2440, AE Rampage, Dual Wield, Double Attack, Slowable (25% mit), Always Calls for Help, Park raid behind her, Kill adds then boss, Casts: Wind of Xegony (PBAE, 1000 DD + 200/tick + 30% slow, Magic -400, 13 curse, 30s recast), 1.5M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+<div class="copy-text-container"><pre class="copy-text-content" id="copy-box">&lt;Xegony the Queen of Air&gt; - CH Chain: 1sec, 2sec slowed, Hits 2440, AE Rampage, Dual Wield, Double Attack, Slowable (25% mit), Always Calls for Help, Park raid behind her, Waves on damage then 85/70/55/40/25, Kite adds off her, Clerics at 115, Casts: Wind of Xegony (PBAE, 1000 DD + 200/tick + 30% slow, Magic -400, 13 curse, 30s recast), 1.5M HP</pre><button class="copy-button" onclick="copyText('copy-box')">Copy to Clipboard</button></div>
+
+<a href="/assets/img/Air-Map-Xegony.svg" target="_blank">
+  <img src="/assets/img/Air-Map-Xegony.svg" alt="Xegony positions"/>
+</a>
 
 One person per group needs a **Wind Etched Key**. When that person clicks the rainbow in [Plane of Air](/strategy/plane_of_air), the raid or group has **5 minutes** to click up. Kill **[Muzlakh the Chosen](/strategy/muzlakh_the_chosen)** at zone-up.
 
@@ -86,13 +90,13 @@ Clear **High Councilman of the Queen** and **A Prismatic Guardian of Xegony** in
 
 ![Xegony-Trash](/assets/img/Xegony-Trash.jpg)
 
-Tank her away from the raid. Park the raid behind her. A kite team grabs adds so they do not run the tank.
+Park the raid west of her, behind her and away from the add spawns. Tank her on the east side of that room.
 
-She is **Slowable** (25% mit). AE Rampage. Dual Wield. Double Attack. Hits 2440. Attack delay 10. 1.5M HP.
+She is **Slowable** (25% mit). She AE rampages, dual wields, and double attacks, hits for 2440 on a 10 delay, and has 1.5M HP.
 
-**Wind of Xegony** is a PBAE (1000 DD + 200/tick + 30% slow, Magic -400, 13 curse, AoE 100, 30s recast). Cure curse.
+**Wind of Xegony** is a PBAE (1000 DD + 200/tick + 30% slow, Magic -400, 13 curse, 30s recast). It reaches 125, so it hits the clerics at 115, and the wall does not stop it. Cure curse.
 
-Six add waves: on engage, then **85%**, **70%**, **55%**, **40%**, **25%**. Kill the wave, then go back to her. Waves can spawn in different orders. Adds are mezzable.
+The first wave comes as soon as she takes damage, then at **85%**, **70%**, **55%**, **40%**, and **25%**. The order changes. Kill the wave, then go back to her. Adds are mezzable. About every 15 seconds an add drops its target. Within 30 of her it keeps a point of hate, so kite the adds off her or they stay on the tank. If the raid drops combat, she ports home and the adds return.
 
 ![Xegony-Wave-1](/assets/img/Xegony-Wave-1.jpg) ![Xegony-Wave-2](/assets/img/Xegony-Wave-2.jpg) ![Xegony-Wave-3](/assets/img/Xegony-Wave-3.jpg) ![Xegony-Wave-4](/assets/img/Xegony-Wave-4.jpg) ![Xegony-Wave-5](/assets/img/Xegony-Wave-5.jpg) ![Xegony-Wave-6](/assets/img/Xegony-Wave-6.jpg)
 
