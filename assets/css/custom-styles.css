@@ -82,6 +82,19 @@
   color: #ccc;
 }
 
+#tooltip-container a {
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+  border-radius: 0;
+  max-width: none;
+  font: inherit;
+  text-decoration: none;
+}
+
 #tooltip-container .item-details {
   display: flex;
   justify-content: space-between;
@@ -431,7 +444,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 
-.spell-tooltip {
+#spell-tooltip-container .spell-tooltip {
     font-family: system-ui, sans-serif;
     padding: 12px;
     background: #1a1a1a;
@@ -441,7 +454,7 @@ h1, h2, h3, h4, h5, h6 {
     max-width: 300px;
 }
 
-.spell-tooltip h4 {
+#spell-tooltip-container .spell-tooltip h4 {
     margin: 0 0 8px 0;
     color: #f5f5f5;
     font-size: 1.1em;
@@ -469,12 +482,12 @@ h1, h2, h3, h4, h5, h6 {
 .item-tooltip { /* styles */ }
 
 /* Spell tooltips */
-.spell-tooltip { 
+#spell-tooltip-container .spell-tooltip { 
     /* Reset any inherited item styles */
     background-image: none !important;
 }
 
-.spell-tooltip .item-icon {
+#spell-tooltip-container .spell-tooltip .item-icon {
     display: none !important;
 }
 
@@ -505,7 +518,7 @@ a[href^="https://www.pqdi.cc/spell/"]:hover {
     display: none !important;
 }
 
-.spell-tooltip {
+#spell-tooltip-container .spell-tooltip {
     background: #1a1a1a;
     border: 1px solid #333;
     border-radius: 4px;
@@ -881,25 +894,25 @@ h2 {
 }
 
 /* Keep spell tooltip styles consistent in both light and dark modes */
-[data-theme="light"] .spell-tooltip,
-[data-theme="dark"] .spell-tooltip {
+[data-theme="light"] #spell-tooltip-container .spell-tooltip,
+[data-theme="dark"] #spell-tooltip-container .spell-tooltip {
   background: #1a1a1a;
   border: 1px solid #333;
   color: #f5f5f5;
 }
 
-[data-theme="light"] .spell-tooltip h4,
-[data-theme="dark"] .spell-tooltip h4 {
+[data-theme="light"] #spell-tooltip-container .spell-tooltip h4,
+[data-theme="dark"] #spell-tooltip-container .spell-tooltip h4 {
   color: #f5f5f5;
 }
 
-[data-theme="light"] .spell-tooltip .spell-meta,
-[data-theme="dark"] .spell-tooltip .spell-meta {
+[data-theme="light"] #spell-tooltip-container .spell-tooltip .spell-meta,
+[data-theme="dark"] #spell-tooltip-container .spell-tooltip .spell-meta {
   color: #888;
 }
 
-[data-theme="light"] .spell-tooltip .spell-effect,
-[data-theme="dark"] .spell-tooltip .spell-effect {
+[data-theme="light"] #spell-tooltip-container .spell-tooltip .spell-effect,
+[data-theme="dark"] #spell-tooltip-container .spell-tooltip .spell-effect {
   color: #f5f5f5;
   border-top: 1px solid #333;
 }
