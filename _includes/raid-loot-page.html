@@ -77,7 +77,7 @@
               {% for table in boss.tables %}
                 <div class="raid-loot-table" data-loot-table>
                   <div class="raid-loot-table-head">
-                    <strong>{{ table.label }}</strong>
+                    <strong>{{ table.label }}{% if table.new %} <span class="raid-loot-flag is-new">New</span>{% endif %}</strong>
                     <span>
                       {% assign table_id_digits = table.id | plus: 0 | append: "" %}
                       {% if table.id == table_id_digits %}
@@ -96,10 +96,15 @@
                         data-loot-item
                         data-classes="{{ class_list }}"
                         data-retired="{% if item.retired %}1{% else %}0{% endif %}"
-                        data-search="{{ item.name | downcase | escape }} {{ boss.name | downcase | escape }} {{ zone.name | downcase | escape }} {{ table.label | downcase | escape }}"
+                        data-search="{{ item.name | downcase | escape }} {{ boss.name | downcase | escape }} {{ zone.name | downcase | escape }} {{ table.label | downcase | escape }}{% if item.new %} new{% endif %}"
                       >
                         <span class="raid-loot-item-name">
-                          <a href="https://www.pqdi.cc/item/{{ item.id }}" target="_blank" rel="noopener">{{ item.name }}</a>
+                          {% if item.pqdi == false %}
+                            {{ item.name }}
+                          {% else %}
+                            <a href="https://www.pqdi.cc/item/{{ item.id }}" target="_blank" rel="noopener">{{ item.name }}</a>
+                          {% endif %}
+                          {% if item.new %}<span class="raid-loot-flag is-new">New</span>{% endif %}
                           {% if item.retired %}<span class="raid-loot-flag">Retired</span>{% endif %}
                           {% if item.nodrop %}<span class="raid-loot-flag">No Drop</span>{% endif %}
                           {% if item.lore %}<span class="raid-loot-flag">Lore</span>{% endif %}

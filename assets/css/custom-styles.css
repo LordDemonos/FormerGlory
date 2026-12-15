@@ -2369,6 +2369,10 @@ body:not(.strategy-page):not(.spoilers-page) .view-toggle {
   text-transform: uppercase;
 }
 
+.raid-loot-flag.is-new {
+  color: #3cba54;
+}
+
 @media (max-width: 700px) {
   .raid-loot-item {
     grid-template-columns: auto minmax(0, 1fr);
@@ -2520,6 +2524,10 @@ body:not(.strategy-page):not(.spoilers-page) .view-toggle {
   background: #d4c7e8;
   border-color: #bba8d6;
   color: #4a2f72;
+}
+
+[data-theme="light"] .raid-loot-flag.is-new {
+  color: #1d5a28;
 }
 
 [data-theme="light"] .raid-loot-boss-name {

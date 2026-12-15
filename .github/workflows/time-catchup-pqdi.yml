@@ -1,0 +1,83 @@
+name: Time catch-up PQDI links
+
+on:
+  schedule:
+    # 11:00 AM ET. Rechecks Plane of Time bonus tables until PQDI lists them.
+    - cron: '0 16 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Check PQDI without opening a PR'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: time-catchup-pqdi
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Use LF in this job
+        run: |
+          git config core.autocrlf false
+          git config core.eol lf
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Unit tests
+        run: python assets/py/test_time_catchup_loot.py
+
+      - name: Match pending Time loot to PQDI
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python assets/py/sync_time_catchup_pqdi.py --dry-run \
+              --report time-catchup-pqdi-report.md \
+              --delay 0.25
+          else
+            python assets/py/sync_time_catchup_pqdi.py \
+              --report time-catchup-pqdi-report.md \
+              --delay 0.25
+          fi
+
+      - name: Job summary
+        if: always()
+        run: |
+          if [ -f time-catchup-pqdi-report.md ]; then
+            cat time-catchup-pqdi-report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Open PR if PQDI links changed
+        if: github.event.inputs.dry_run != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B time-catchup-pqdi
+          git add -- _data/raid_loot.json
+          if git diff --cached --quiet; then
+            echo "No PQDI link changes."
+            exit 0
+          fi
+          git commit -m "Link Time catch-up loot to PQDI" \
+            -m "Daily check for the January Plane of Time bonus tables."
+          git push --force origin HEAD:time-catchup-pqdi
+          PR=$(gh pr list --head time-catchup-pqdi --state open --json number --jq '.[0].number // empty')
+          if [ -n "$PR" ]; then
+            gh pr edit "$PR" --title "Link Time catch-up loot to PQDI" --body-file time-catchup-pqdi-report.md
+          else
+            gh pr create --title "Link Time catch-up loot to PQDI" \
+              --body-file time-catchup-pqdi-report.md \
+              --base "${{ github.ref_name }}" \
+              --head time-catchup-pqdi
+          fi
