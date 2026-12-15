@@ -1332,6 +1332,18 @@ body:not(.strategy-page):not(.spoilers-page) .view-toggle {
   border-color: currentColor;
 }
 
+a.raid-loot-new-jump {
+  color: #3cba54;
+  border-color: #3cba54;
+  text-decoration: none;
+}
+
+a.raid-loot-new-jump:hover {
+  color: #102216;
+  background: #3cba54;
+  border-color: #3cba54;
+}
+
 .focus-guide-count {
   margin-left: auto;
   color: #9e9e9e;
@@ -1423,6 +1435,17 @@ body:not(.strategy-page):not(.spoilers-page) .view-toggle {
 [data-theme="light"] .focus-guide-clear {
   border-color: #ccc;
   color: #555;
+}
+
+[data-theme="light"] a.raid-loot-new-jump {
+  color: #1d5a28;
+  border-color: #1d5a28;
+}
+
+[data-theme="light"] a.raid-loot-new-jump:hover {
+  color: #fff;
+  background: #1d5a28;
+  border-color: #1d5a28;
 }
 
 [data-theme="light"] .focus-guide-effect-name {
